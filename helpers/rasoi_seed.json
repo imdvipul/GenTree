@@ -1,0 +1,4041 @@
+[
+  {
+    "id": "undhiyu-traditional",
+    "title": "Surti Undhiyu",
+    "nativeTitle": "સુરતી ઊંધિયું",
+    "cuisine": "Gujarati",
+    "dietary": "Vegetarian",
+    "prepTime": 40,
+    "cookTime": 50,
+    "servings": 4,
+    "difficulty": "Expert",
+    "image": "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+    "description": "The crowning jewel of Gujarati winter feasts — an authentic slow-cooked mélange of Surti papdi, purple yam (kand), sweet potatoes, baby eggplants, and crispy spiced methi muthias steeped in fresh coconut and coriander masala.",
+    "ingredients": [
+      {
+        "item": "Surti Papdi (flat beans)",
+        "quantity": 200,
+        "unit": "g",
+        "notes": "stringed & split"
+      },
+      {
+        "item": "Purple Yam (Kand)",
+        "quantity": 150,
+        "unit": "g",
+        "notes": "peeled & cubed"
+      },
+      {
+        "item": "Sweet Potatoes (Shakarkandi)",
+        "quantity": 150,
+        "unit": "g",
+        "notes": "cubed"
+      },
+      {
+        "item": "Baby Brinjals (Ravaiya)",
+        "quantity": 6,
+        "unit": "pcs",
+        "notes": "slit into 4 criss-cross"
+      },
+      {
+        "item": "Baby Potatoes",
+        "quantity": 6,
+        "unit": "pcs",
+        "notes": "peeled & slit"
+      },
+      {
+        "item": "Fresh Fenugreek (Methi) leaves",
+        "quantity": 1,
+        "unit": "cup",
+        "notes": "finely chopped"
+      },
+      {
+        "item": "Besan (Gram flour)",
+        "quantity": 0.5,
+        "unit": "cup",
+        "notes": "for muthia"
+      },
+      {
+        "item": "Fresh grated coconut",
+        "quantity": 0.75,
+        "unit": "cup"
+      },
+      {
+        "item": "Fresh Coriander",
+        "quantity": 1,
+        "unit": "cup",
+        "notes": "finely chopped"
+      },
+      {
+        "item": "Ginger-Green Chilli paste",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "White Sesame Seeds (Til)",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Ajwain (Carom seeds)",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Mustard oil / Peanut oil",
+        "quantity": 4,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Asafoetida (Hing)",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Prepare the green stuffing masala: In a bowl, combine grated coconut, chopped coriander, sesame seeds, ginger-chilli paste, coriander-cumin powder, turmeric, sugar, salt, and a dash of oil.",
+        "tip": "Tasting the raw green masala now ensures the balance of sweet, spicy, and tangy is perfect."
+      },
+      {
+        "step": 2,
+        "instruction": "Stuff baby eggplants and baby potatoes generously with part of the green masala. Reserve the rest for vegetables."
+      },
+      {
+        "step": 3,
+        "instruction": "Make Methi Muthia: Mix chopped methi, besan, whole wheat flour, turmeric, chilli powder, oil, and a pinch of baking soda. Shape into small oval dumplings and deep-fry or steam until golden crisp."
+      },
+      {
+        "step": 4,
+        "instruction": "In a traditional clay handi or heavy-bottomed pot, heat peanut oil. Add ajwain and hing. Layer the stringed beans at the bottom, then roots (kand, sweet potato), followed by stuffed brinjals and potatoes."
+      },
+      {
+        "step": 5,
+        "instruction": "Spread remaining green masala and muthias on top. Sprinkle 1/2 cup warm water. Cover with a rimmed plate filled with water, seal, and cook on low heat for 40 minutes without stirring aggressively.",
+        "tip": "Keeping water on the lid traps moisture and creates convection steam inside the pot."
+      },
+      {
+        "step": 6,
+        "instruction": "Gently mix with a flat ladle once all root vegetables are fork-tender. Garnish with fresh coconut and coriander. Serve hot with warm Puri and Jalebi."
+      }
+    ],
+    "secretTip": "For Jain version, replace kand, potatoes, and ginger with raw banana and sunth (dry ginger powder).",
+    "tags": [
+      "Winter Special",
+      "Traditional",
+      "Clay Pot",
+      "Uttrayan Feast"
+    ]
+  },
+  {
+    "id": "khaman-dhokla-nylon",
+    "title": "Nylon Khaman Dhokla",
+    "nativeTitle": "નાયલોન ખમણ ઢોકળા",
+    "cuisine": "Gujarati",
+    "dietary": "Pure Jain",
+    "prepTime": 10,
+    "cookTime": 20,
+    "servings": 4,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800&auto=format&fit=crop&q=80",
+    "description": "Cloud-soft, melt-in-mouth spongy steamed gram flour cakes infused with a fragrant tempered syrup of mustard seeds, green chillies, curry leaves, and lemon zest.",
+    "ingredients": [
+      {
+        "item": "Fine Besan (Gram flour)",
+        "quantity": 2,
+        "unit": "cups",
+        "notes": "sieved"
+      },
+      {
+        "item": "Water",
+        "quantity": 1.5,
+        "unit": "cups"
+      },
+      {
+        "item": "Lemon Juice / Citric Acid (Nimbu ke phool)",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Sugar",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Turmeric powder",
+        "quantity": 0.25,
+        "unit": "tsp",
+        "notes": "do not add too much"
+      },
+      {
+        "item": "Cooking Oil",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Fruit Salt (Eno) or Baking Soda",
+        "quantity": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "Mustard Seeds (Rai)",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Green Chillies",
+        "quantity": 4,
+        "unit": "pcs",
+        "notes": "slit lengthwise"
+      },
+      {
+        "item": "Fresh Curry Leaves",
+        "quantity": 12,
+        "unit": "pcs"
+      },
+      {
+        "item": "White Sesame Seeds",
+        "quantity": 1,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "In a mixing bowl, dissolve water, sugar, citric acid, salt, and oil completely. Whisk sieved besan and pinch of turmeric into the water to make a smooth, lump-free ribbon batter.",
+        "tip": "Too much turmeric reacts with fruit salt causing reddish spots; keep it minimal."
+      },
+      {
+        "step": 2,
+        "instruction": "Boil water in a steamer and grease an 8-inch plate with oil. Add fruit salt to the batter, add 1 tsp water on top, and whisk quickly in one direction until the batter doubles in volume and turns airy."
+      },
+      {
+        "step": 3,
+        "instruction": "Immediately pour batter into the greased pan and steam on high flame for 18–20 minutes without opening the lid."
+      },
+      {
+        "step": 4,
+        "instruction": "Prepare Tempering: Heat 2 tbsp oil, crackle mustard seeds, add sesame, slit chillies, and curry leaves. Pour 1 cup of warm water with 1 tbsp sugar and pinch of salt. Boil for 1 minute."
+      },
+      {
+        "step": 5,
+        "instruction": "Cut the cooled steamed dhokla into diamond cubes. Pour warm tempering syrup evenly all over the cakes so they soak up the moisture completely."
+      }
+    ],
+    "secretTip": "Pouring warm tempering water over warm (not boiling hot) dhokla is the secret to cotton-soft nylon sponginess.",
+    "tags": [
+      "Breakfast",
+      "Tea Time Snack",
+      "Steamed",
+      "Jain Friendly"
+    ]
+  },
+  {
+    "id": "dal-baati-churma",
+    "title": "Rajasthani Dal Baati Churma",
+    "nativeTitle": "दाल बाटी चूरमा",
+    "cuisine": "Rajasthani",
+    "dietary": "Satvik",
+    "prepTime": 30,
+    "cookTime": 45,
+    "servings": 4,
+    "difficulty": "Medium",
+    "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800&auto=format&fit=crop&q=80",
+    "description": "Crispy whole-wheat flour baatis baked golden over embers or tandoor, dunked into melted pure desi ghee, served alongside spicy Panchmel Dal and sweet cardamom Churma.",
+    "ingredients": [
+      {
+        "item": "Coarse Whole Wheat Flour (Gehu ka atta)",
+        "quantity": 2,
+        "unit": "cups"
+      },
+      {
+        "item": "Semolina (Sooji)",
+        "quantity": 0.25,
+        "unit": "cup"
+      },
+      {
+        "item": "Pure Desi Cow Ghee",
+        "quantity": 1,
+        "unit": "cup",
+        "notes": "for moin and dunking"
+      },
+      {
+        "item": "Ajwain (Carom seeds)",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Panchmel Dal (Chana, Toor, Moong, Urad, Masoor)",
+        "quantity": 1.5,
+        "unit": "cups"
+      },
+      {
+        "item": "Ghee for Dal Tadka",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Cumin & Mustard seeds",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Dry Kashmiri Red Chillies",
+        "quantity": 3,
+        "unit": "pcs"
+      },
+      {
+        "item": "Jaggery / Boora Sugar for Churma",
+        "quantity": 0.75,
+        "unit": "cup"
+      },
+      {
+        "item": "Green Cardamom powder",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Make Baati Dough: Mix wheat flour, sooji, ajwain, salt, and 4 tbsp warm ghee. Rub until crumbly. Knead a stiff, firm dough with lukewarm water. Shape into round smooth balls with a slight thumb dent in the center."
+      },
+      {
+        "step": 2,
+        "instruction": "Bake in preheated baati oven or air fryer at 190°C for 25–30 minutes, turning halfway until golden brown and cracked on top."
+      },
+      {
+        "step": 3,
+        "instruction": "Crush hot baatis lightly and dunk them completely in a bowl of warm desi ghee."
+      },
+      {
+        "step": 4,
+        "instruction": "Panchmel Dal: Pressure cook mixed dals with turmeric and salt. Prepare double ghee tadka with hing, cumin, dry red chillies, ginger, tomatoes, and garam masala. Simmer together for 10 minutes."
+      },
+      {
+        "step": 5,
+        "instruction": "Make Churma: Crumble 2 warm baatis into fine powder in a grinder or hand pestle. Blend with warm ghee, powdered sugar/jaggery, cardamom, and slivered almonds."
+      }
+    ],
+    "secretTip": "Always dip hot baatis directly into warm melted ghee — cold baatis will not absorb the fragrant ghee into their cores.",
+    "tags": [
+      "Royal Feast",
+      "Traditional",
+      "Desi Ghee",
+      "Special Occasion"
+    ]
+  },
+  {
+    "id": "dal-makhani-punjabi",
+    "title": "Authentic Amritsari Dal Makhani",
+    "nativeTitle": "ਦਾਲ ਮਖਣੀ",
+    "cuisine": "Punjabi",
+    "dietary": "Vegetarian",
+    "prepTime": 20,
+    "cookTime": 120,
+    "servings": 4,
+    "difficulty": "Medium",
+    "image": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=800&auto=format&fit=crop&q=80",
+    "description": "Rich, velvety black lentils (sabut urad) and red kidney beans (rajma) slow-simmered overnight with ripe tomatoes, white butter (makkhan), and finished with aromatic Kasuri Methi and fresh cream.",
+    "ingredients": [
+      {
+        "item": "Whole Black Urad Dal",
+        "quantity": 1,
+        "unit": "cup",
+        "notes": "soaked 8 hours"
+      },
+      {
+        "item": "Rajma (Red Kidney Beans)",
+        "quantity": 0.25,
+        "unit": "cup",
+        "notes": "soaked 8 hours"
+      },
+      {
+        "item": "Desi White Butter (Makhan)",
+        "quantity": 4,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Fresh Cream (Malai)",
+        "quantity": 0.33,
+        "unit": "cup"
+      },
+      {
+        "item": "Fresh Tomato Puree",
+        "quantity": 1.5,
+        "unit": "cups"
+      },
+      {
+        "item": "Ginger-Garlic Paste",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Degi Mirch (Kashmiri chilli)",
+        "quantity": 1.5,
+        "unit": "tbsp",
+        "notes": "for bright red color"
+      },
+      {
+        "item": "Kasuri Methi",
+        "quantity": 1,
+        "unit": "tbsp",
+        "notes": "roasted & crushed"
+      },
+      {
+        "item": "Garam Masala",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Rinse soaked urad and rajma thoroughly. Pressure cook with 4 cups water, salt, black cardamom, and half the degi mirch for 8–10 whistles until ultra soft."
+      },
+      {
+        "step": 2,
+        "instruction": "In a deep handi, heat butter and cook ginger-garlic paste until fragrant. Add tomato puree and cook on low heat until oil separates from the sides."
+      },
+      {
+        "step": 3,
+        "instruction": "Add the boiled dal along with cooking water. Mash a few lentils against the side of the pot to release natural starch and build velvety creaminess."
+      },
+      {
+        "step": 4,
+        "instruction": "Simmer on the lowest possible heat for at least 60–90 minutes, stirring occasionally and adding hot water as needed.",
+        "tip": "The longer it simmers, the creamier and more deeply flavorful the dal becomes."
+      },
+      {
+        "step": 5,
+        "instruction": "Finish with roasted crushed kasuri methi, garam masala, dollop of fresh butter, and swirl of malai. Serve with garlic naan or jeera rice."
+      }
+    ],
+    "secretTip": "Dhungar technique (smoking with a hot coal and ghee) at the end gives that authentic dhaba smoky aroma.",
+    "tags": [
+      "Punjabi Classic",
+      "Slow Cooked",
+      "Comfort Food",
+      "Party Favorite"
+    ]
+  },
+  {
+    "id": "masala-dosa-mysore",
+    "title": "Crispy Mysore Masala Dosa",
+    "nativeTitle": "ಮೈಸೂರು ಮಸಾಲ ದೋಸೆ",
+    "cuisine": "South Indian",
+    "dietary": "Vegetarian",
+    "prepTime": 20,
+    "cookTime": 15,
+    "servings": 4,
+    "difficulty": "Medium",
+    "image": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=800&auto=format&fit=crop&q=80",
+    "description": "Golden, crispy crepe fermented to perfection, smeared on the inside with spicy red garlic-chilli chutney, stuffed with comforting potato masala (Aloo Palya), and served with fresh coconut chutney and hot Sambar.",
+    "ingredients": [
+      {
+        "item": "Fermented Dosa Batter",
+        "quantity": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "Boiled Potatoes",
+        "quantity": 4,
+        "unit": "pcs",
+        "notes": "roughly mashed"
+      },
+      {
+        "item": "Onions",
+        "quantity": 2,
+        "unit": "pcs",
+        "notes": "thinly sliced"
+      },
+      {
+        "item": "Mustard seeds & Chana dal",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Green chillies & Ginger",
+        "quantity": 1,
+        "unit": "tbsp",
+        "notes": "finely chopped"
+      },
+      {
+        "item": "Curry Leaves",
+        "quantity": 10,
+        "unit": "pcs"
+      },
+      {
+        "item": "Red Mysore Chutney (roasted chana, garlic, byadagi chilli)",
+        "quantity": 4,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Butter / Ghee for frying",
+        "quantity": 4,
+        "unit": "tbsp"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Make Aloo Palya (Potato filling): Temper mustard seeds, chana dal, curry leaves, green chillies, and ginger in oil. Sauté onions until translucent. Add turmeric and mashed potatoes. Mix well with coriander."
+      },
+      {
+        "step": 2,
+        "instruction": "Heat a heavy cast iron tawa until water droplets sizzle. Wipe with an onion halve and oil paper."
+      },
+      {
+        "step": 3,
+        "instruction": "Pour a ladle of batter in the center and spread in quick concentric circles from inside out into a thin crepe."
+      },
+      {
+        "step": 4,
+        "instruction": "Drizzle butter around edges. Once the base turns golden and crisp, smear 1 tbsp of Mysore red chutney evenly over the surface."
+      },
+      {
+        "step": 5,
+        "instruction": "Place a scoop of warm potato masala in the center, fold over like an envelope or roll, and serve instantly with coconut chutney."
+      }
+    ],
+    "secretTip": "Adding 1 tablespoon of cooked poha (flattened rice) to the batter before fermentation ensures extra crispiness and golden color.",
+    "tags": [
+      "Crispy",
+      "South Indian",
+      "Street Food",
+      "Breakfast Classic"
+    ]
+  },
+  {
+    "id": "sabudana-khichdi-farali",
+    "title": "Farali Sabudana Khichdi",
+    "nativeTitle": "સાબુદાણા ખીચડી (ફરાળી)",
+    "cuisine": "Farali",
+    "dietary": "Satvik",
+    "prepTime": 15,
+    "cookTime": 15,
+    "servings": 2,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=800&auto=format&fit=crop&q=80",
+    "description": "Non-sticky, pearl-like tapioca sago pearls sautéed with crunchy crushed roasted peanuts, cumin, green chillies, and potatoes — the ultimate auspicious fasting recipe for Ekadashi, Navratri, and Shivratri.",
+    "ingredients": [
+      {
+        "item": "Sabudana (Tapioca pearls)",
+        "quantity": 1,
+        "unit": "cup",
+        "notes": "soaked 5 hours"
+      },
+      {
+        "item": "Roasted Peanuts",
+        "quantity": 0.5,
+        "unit": "cup",
+        "notes": "coarsely crushed"
+      },
+      {
+        "item": "Boiled Potato",
+        "quantity": 1,
+        "unit": "large",
+        "notes": "peeled and cubed"
+      },
+      {
+        "item": "Cumin seeds (Jeera)",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Green chillies",
+        "quantity": 3,
+        "unit": "pcs",
+        "notes": "finely chopped"
+      },
+      {
+        "item": "Sendha Namak (Rock Salt for fasting)",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Sugar",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Lemon Juice",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Desi Ghee or Peanut Oil",
+        "quantity": 2,
+        "unit": "tbsp"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Soak sabudana with just enough water to submerge it by 1/4 inch. After 5 hours, pearls should be soft when pressed between fingers without hard centers."
+      },
+      {
+        "step": 2,
+        "instruction": "Toss the drained sabudana with coarsely crushed roasted peanuts, rock salt, and sugar in a bowl before cooking. This coats each pearl and prevents sticking!"
+      },
+      {
+        "step": 3,
+        "instruction": "Heat ghee in a pan. Add cumin seeds and let them splutter. Add chopped green chillies and cubed boiled potatoes. Sauté for 2 minutes until potato edges are slightly crisp."
+      },
+      {
+        "step": 4,
+        "instruction": "Add the peanut-coated sabudana. Cook on low-medium flame, stirring gently, until pearls turn translucent (about 4–5 minutes)."
+      },
+      {
+        "step": 5,
+        "instruction": "Turn off heat. Squeeze fresh lemon juice and garnish with fresh coriander. Serve hot with chilled spiced curd (chhas)."
+      }
+    ],
+    "secretTip": "Never soak sabudana in too much water; only 1/4 inch above the pearl level guarantees fluffy, non-sticky pearls every single time.",
+    "tags": [
+      "Fasting / Vrat",
+      "Ekadashi",
+      "Gluten Free",
+      "Quick & Easy"
+    ]
+  },
+  {
+    "id": "gujarati-thepla",
+    "title": "Methi Thepla",
+    "nativeTitle": "મેથી થેપલા",
+    "cuisine": "Gujarati",
+    "dietary": "Vegetarian",
+    "prepTime": 20,
+    "cookTime": 20,
+    "servings": 4,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=800&auto=format&fit=crop&q=80",
+    "description": "Soft, spiced flatbreads made with fresh fenugreek leaves and whole wheat flour — the ultimate Gujarati travel food, perfectly paired with chundo or aamras.",
+    "ingredients": [
+      {
+        "item": "Whole wheat flour",
+        "quantity": 2,
+        "unit": "cups"
+      },
+      {
+        "item": "Fresh methi (fenugreek) leaves",
+        "quantity": 1,
+        "unit": "cup",
+        "notes": "finely chopped"
+      },
+      {
+        "item": "Besan (gram flour)",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Curd (yogurt)",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Turmeric powder",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "Red chilli powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Cumin-coriander powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Sesame seeds",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Oil",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Salt",
+        "quantity": 1,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Mix all dry ingredients and methi leaves in a bowl. Add curd and oil. Knead into a soft dough using minimal water.",
+        "tip": "Methi leaves release moisture, so add water gradually."
+      },
+      {
+        "step": 2,
+        "instruction": "Divide dough into equal balls. Roll each into thin rounds (about 6-7 inches diameter)."
+      },
+      {
+        "step": 3,
+        "instruction": "Heat a tawa over medium flame. Cook each thepla with a little oil on both sides until golden spots appear."
+      },
+      {
+        "step": 4,
+        "instruction": "Stack and serve warm with chundo (sweet mango pickle), curd, or aamras."
+      }
+    ],
+    "secretTip": "Add a teaspoon of sugar to balance the bitterness of methi — this is the secret every Gujarati grandmother swears by.",
+    "tags": [
+      "Breakfast",
+      "Travel Food",
+      "Methi",
+      "Flatbread"
+    ]
+  },
+  {
+    "id": "gujarati-dal-dhokli",
+    "title": "Dal Dhokli",
+    "nativeTitle": "દાળ ઢોકળી",
+    "cuisine": "Gujarati",
+    "dietary": "Vegetarian",
+    "prepTime": 25,
+    "cookTime": 35,
+    "servings": 4,
+    "difficulty": "Medium",
+    "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800&auto=format&fit=crop&q=80",
+    "description": "Spiced wheat dumplings simmered in a sweet-tangy toor dal — a one-pot Gujarati soul food that is wholesome, comforting, and deeply flavourful.",
+    "ingredients": [
+      {
+        "item": "Toor dal (split pigeon peas)",
+        "quantity": 1,
+        "unit": "cup",
+        "notes": "boiled & mashed"
+      },
+      {
+        "item": "Whole wheat flour",
+        "quantity": 1,
+        "unit": "cup",
+        "notes": "for dhokli dough"
+      },
+      {
+        "item": "Tomatoes",
+        "quantity": 2,
+        "unit": "medium",
+        "notes": "chopped"
+      },
+      {
+        "item": "Jaggery",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Tamarind pulp",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Mustard seeds",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Curry leaves",
+        "quantity": 10,
+        "unit": "leaves"
+      },
+      {
+        "item": "Green chillies",
+        "quantity": 2,
+        "unit": "pcs",
+        "notes": "slit"
+      },
+      {
+        "item": "Ghee",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Turmeric, red chilli, coriander-cumin powder",
+        "quantity": 1,
+        "unit": "tsp each"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Make dhokli dough: mix wheat flour with turmeric, chilli powder, oil, and salt. Knead firm dough, roll thin and cut into diamond shapes."
+      },
+      {
+        "step": 2,
+        "instruction": "Prepare dal: heat ghee, add mustard seeds, curry leaves, green chillies. Add tomatoes and cook until soft. Add boiled toor dal, water, jaggery, and tamarind."
+      },
+      {
+        "step": 3,
+        "instruction": "Bring dal to a boil, then drop dhokli diamonds in one by one to prevent sticking.",
+        "tip": "Stir gently every 2 minutes so the dhoklis cook evenly without clumping."
+      },
+      {
+        "step": 4,
+        "instruction": "Simmer for 15-18 minutes until dhoklis are cooked through. Garnish with coriander and a drizzle of ghee."
+      }
+    ],
+    "secretTip": "The dal should be slightly thicker than normal — the dhoklis will absorb dal and thicken it further as they cook.",
+    "tags": [
+      "One Pot",
+      "Comfort Food",
+      "Lunch",
+      "Dal"
+    ]
+  },
+  {
+    "id": "gujarati-khandvi",
+    "title": "Khandvi",
+    "nativeTitle": "ખાંડવી",
+    "cuisine": "Gujarati",
+    "dietary": "Vegetarian",
+    "prepTime": 10,
+    "cookTime": 25,
+    "servings": 4,
+    "difficulty": "Expert",
+    "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d6?w=800&auto=format&fit=crop&q=80",
+    "description": "Silky smooth besan rolls with a coconut-sesame tempering — a Gujarati snack that demands patience and precision but rewards with addictive deliciousness.",
+    "ingredients": [
+      {
+        "item": "Besan (gram flour)",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Buttermilk (chaas)",
+        "quantity": 2,
+        "unit": "cups",
+        "notes": "sour & thin"
+      },
+      {
+        "item": "Ginger-green chilli paste",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Turmeric",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "item": "Oil",
+        "quantity": 2,
+        "unit": "tbsp",
+        "notes": "for tempering"
+      },
+      {
+        "item": "Mustard seeds",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Sesame seeds",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Dried red chillies",
+        "quantity": 2,
+        "unit": "pcs"
+      },
+      {
+        "item": "Fresh grated coconut",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Fresh coriander",
+        "quantity": 2,
+        "unit": "tbsp",
+        "notes": "chopped"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Whisk besan, buttermilk, ginger-chilli paste, turmeric, and salt into a lump-free batter."
+      },
+      {
+        "step": 2,
+        "instruction": "Cook batter in a non-stick pan over low-medium heat, stirring continuously for 8-10 minutes until it thickens and leaves the pan sides.",
+        "tip": "Test readiness by spreading a small amount on a plate — if it peels cleanly after 1 minute, the mixture is ready."
+      },
+      {
+        "step": 3,
+        "instruction": "Quickly spread thin layers on greased plates or a marble surface. Let cool for 2-3 minutes, then cut into 2-inch wide strips and roll tightly."
+      },
+      {
+        "step": 4,
+        "instruction": "Heat oil, add mustard seeds, sesame, dried chillies. Pour tempering over rolls. Garnish with coconut and coriander."
+      }
+    ],
+    "secretTip": "The key is completely smooth batter and constant stirring — stop stirring even for a moment and you get lumps.",
+    "tags": [
+      "Snack",
+      "Tea-Time",
+      "Besan",
+      "No Onion Garlic"
+    ]
+  },
+  {
+    "id": "gujarati-sev-tameta",
+    "title": "Sev Tameta Nu Shaak",
+    "nativeTitle": "સેવ ટામેટા નું શાક",
+    "cuisine": "Gujarati",
+    "dietary": "Vegetarian",
+    "prepTime": 10,
+    "cookTime": 15,
+    "servings": 3,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800&auto=format&fit=crop&q=80",
+    "description": "A beloved quick Gujarati curry of tangy tomatoes topped with crunchy sev — simple everyday comfort in under 20 minutes.",
+    "ingredients": [
+      {
+        "item": "Tomatoes",
+        "quantity": 4,
+        "unit": "medium",
+        "notes": "roughly chopped"
+      },
+      {
+        "item": "Thick sev",
+        "quantity": 0.5,
+        "unit": "cup",
+        "notes": "for garnish"
+      },
+      {
+        "item": "Oil",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Mustard seeds",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Cumin seeds",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "Green chillies",
+        "quantity": 2,
+        "unit": "pcs",
+        "notes": "chopped"
+      },
+      {
+        "item": "Curry leaves",
+        "quantity": 8,
+        "unit": "leaves"
+      },
+      {
+        "item": "Sugar",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Turmeric, red chilli powder",
+        "quantity": 0.5,
+        "unit": "tsp each"
+      },
+      {
+        "item": "Fresh coriander",
+        "quantity": 2,
+        "unit": "tbsp"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Heat oil, splutter mustard and cumin. Add green chillies and curry leaves. Sauté for 30 seconds."
+      },
+      {
+        "step": 2,
+        "instruction": "Add tomatoes, all spice powders, salt and sugar. Cook covered on medium heat for 10 minutes until tomatoes break down."
+      },
+      {
+        "step": 3,
+        "instruction": "Adjust consistency — it should be saucy, not dry. Finish with coriander."
+      },
+      {
+        "step": 4,
+        "instruction": "Serve immediately topped with a generous handful of thick sev. Pair with roti or rice.",
+        "tip": "Add sev only at the table — not while cooking — to keep it crunchy."
+      }
+    ],
+    "secretTip": "A pinch of asafoetida (hing) added with the mustard seeds lifts the whole flavour of this simple curry.",
+    "tags": [
+      "Quick",
+      "Everyday",
+      "Tomato",
+      "Vegetarian"
+    ]
+  },
+  {
+    "id": "gujarati-mohanthal",
+    "title": "Mohanthal",
+    "nativeTitle": "મોહનથાળ",
+    "cuisine": "Gujarati",
+    "dietary": "Vegetarian",
+    "prepTime": 15,
+    "cookTime": 30,
+    "servings": 12,
+    "difficulty": "Medium",
+    "image": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=800&auto=format&fit=crop&q=80",
+    "description": "A rich, ghee-laden Gujarati fudge made from roasted besan, sugar syrup, saffron, and cardamom — prepared as prasad and during festivals like Diwali.",
+    "ingredients": [
+      {
+        "item": "Coarse besan (gram flour)",
+        "quantity": 2,
+        "unit": "cups"
+      },
+      {
+        "item": "Ghee",
+        "quantity": 0.75,
+        "unit": "cup"
+      },
+      {
+        "item": "Sugar",
+        "quantity": 1.5,
+        "unit": "cups"
+      },
+      {
+        "item": "Water",
+        "quantity": 0.75,
+        "unit": "cup",
+        "notes": "for sugar syrup"
+      },
+      {
+        "item": "Cardamom powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Saffron strands",
+        "quantity": 0.25,
+        "unit": "tsp",
+        "notes": "soaked in 2 tbsp warm milk"
+      },
+      {
+        "item": "Cashews & almonds",
+        "quantity": 0.25,
+        "unit": "cup",
+        "notes": "chopped, for garnish"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Mix ghee into besan and rub well until it resembles breadcrumbs. Rest for 20 minutes (this is called \"ghee leavening\")."
+      },
+      {
+        "step": 2,
+        "instruction": "Roast besan-ghee mixture on low heat, stirring constantly for 20-25 minutes until it turns golden and smells nutty.",
+        "tip": "Patience is key — underoasted besan will taste raw and bitter."
+      },
+      {
+        "step": 3,
+        "instruction": "Make sugar syrup of 1.5 string consistency. Add saffron milk and cardamom powder to the syrup."
+      },
+      {
+        "step": 4,
+        "instruction": "Pour syrup into roasted besan, stir quickly, and transfer to a greased tray. Garnish with nuts. Set for 2 hours before cutting."
+      }
+    ],
+    "secretTip": "Rubbing ghee into dry besan before roasting (moin technique) gives mohanthal its distinctive melt-in-mouth crumbly texture.",
+    "tags": [
+      "Mithai",
+      "Diwali",
+      "Festive",
+      "Besan",
+      "Sweet"
+    ]
+  },
+  {
+    "id": "gujarati-ringan-no-olo",
+    "title": "Ringan No Olo",
+    "nativeTitle": "રીંગણ નો ઓળો",
+    "cuisine": "Gujarati",
+    "dietary": "Vegetarian",
+    "prepTime": 10,
+    "cookTime": 25,
+    "servings": 3,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1626200419199-391ae4be7a41?w=800&auto=format&fit=crop&q=80",
+    "description": "Smoky fire-roasted eggplant mashed with spices, fresh garlic, and coriander — the Gujarati counterpart to baingan bharta, but sharper and more rustic.",
+    "ingredients": [
+      {
+        "item": "Large brinjal (eggplant)",
+        "quantity": 1,
+        "unit": "large",
+        "notes": "about 400g"
+      },
+      {
+        "item": "Garlic cloves",
+        "quantity": 6,
+        "unit": "pcs",
+        "notes": "minced"
+      },
+      {
+        "item": "Green chillies",
+        "quantity": 3,
+        "unit": "pcs",
+        "notes": "finely chopped"
+      },
+      {
+        "item": "Onion",
+        "quantity": 1,
+        "unit": "medium",
+        "notes": "finely chopped"
+      },
+      {
+        "item": "Fresh coriander",
+        "quantity": 3,
+        "unit": "tbsp",
+        "notes": "chopped"
+      },
+      {
+        "item": "Lemon juice",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Oil or ghee",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Cumin seeds",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Salt",
+        "quantity": 1,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Roast brinjal directly over gas flame, turning frequently, until completely charred and collapsed. Cool, then peel and mash the flesh."
+      },
+      {
+        "step": 2,
+        "instruction": "Heat oil/ghee. Add cumin, then garlic. Sauté until golden. Add onions and cook until translucent."
+      },
+      {
+        "step": 3,
+        "instruction": "Add mashed brinjal, green chillies, salt. Mix and cook for 5 minutes on medium heat."
+      },
+      {
+        "step": 4,
+        "instruction": "Finish with lemon juice and fresh coriander. Serve with bajra rotla and a dollop of white butter."
+      }
+    ],
+    "secretTip": "Roasting directly on the flame (not in an oven) is non-negotiable — the charred skin is what creates the authentic smoky depth.",
+    "tags": [
+      "Smoky",
+      "Rustic",
+      "Brinjal",
+      "Village Food"
+    ]
+  },
+  {
+    "id": "gujarati-sukhdi",
+    "title": "Sukhdi (Gur Papdi)",
+    "nativeTitle": "સુખડી / ગોળ પાપડી",
+    "cuisine": "Gujarati",
+    "dietary": "Vegetarian",
+    "prepTime": 5,
+    "cookTime": 15,
+    "servings": 8,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=800&auto=format&fit=crop&q=80",
+    "description": "A three-ingredient Gujarati sweet made from whole wheat flour, ghee, and jaggery — traditionally offered as prasad and given to new mothers for strength.",
+    "ingredients": [
+      {
+        "item": "Whole wheat flour (atta)",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Ghee",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "item": "Jaggery (gur)",
+        "quantity": 0.75,
+        "unit": "cup",
+        "notes": "grated or powdered"
+      },
+      {
+        "item": "Cardamom powder",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "Poppy seeds (khus khus)",
+        "quantity": 1,
+        "unit": "tsp",
+        "notes": "optional"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Melt ghee in a heavy pan. Add wheat flour and roast on low-medium heat, stirring continuously for 10-12 minutes until golden and aromatic.",
+        "tip": "Colour changes from pale to deep golden — do not rush this step."
+      },
+      {
+        "step": 2,
+        "instruction": "Remove from heat. Quickly add powdered jaggery and cardamom. Mix well (jaggery melts from residual heat)."
+      },
+      {
+        "step": 3,
+        "instruction": "Pour into a greased thali or tray. Flatten with a spatula. Mark into diamond shapes while still warm and soft."
+      },
+      {
+        "step": 4,
+        "instruction": "Allow to cool for 15-20 minutes before separating the pieces."
+      }
+    ],
+    "secretTip": "Work fast after adding jaggery — it sets quickly. If it hardens too fast, reheat gently for 30 seconds.",
+    "tags": [
+      "Prasad",
+      "Mithai",
+      "3 Ingredients",
+      "Quick Sweet"
+    ]
+  },
+  {
+    "id": "gujarati-locho",
+    "title": "Surat Locho",
+    "nativeTitle": "સુરત લોચો",
+    "cuisine": "Gujarati",
+    "dietary": "Vegetarian",
+    "prepTime": 480,
+    "cookTime": 20,
+    "servings": 4,
+    "difficulty": "Medium",
+    "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d6?w=800&auto=format&fit=crop&q=80",
+    "description": "Surat's beloved failed-dhokla-turned-street-food — a soft, crumbly steamed snack made from fermented chana dal batter, served with sev, raw onion, and spicy garlic chutney.",
+    "ingredients": [
+      {
+        "item": "Chana dal",
+        "quantity": 1.5,
+        "unit": "cups",
+        "notes": "soaked 6 hours, ground"
+      },
+      {
+        "item": "Poha (flattened rice)",
+        "quantity": 0.25,
+        "unit": "cup",
+        "notes": "soaked & ground with dal"
+      },
+      {
+        "item": "Curd",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Eno fruit salt",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Oil",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Thick sev",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "item": "Raw onion",
+        "quantity": 1,
+        "unit": "medium",
+        "notes": "finely chopped"
+      },
+      {
+        "item": "Garlic green chutney",
+        "quantity": 4,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Lemon juice",
+        "quantity": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Grind soaked chana dal and poha into a coarse batter. Add curd, salt. Ferment overnight (or 6-8 hours)."
+      },
+      {
+        "step": 2,
+        "instruction": "Add Eno to batter, fold gently. Steam in a greased thali for 15-18 minutes.",
+        "tip": "Unlike dhokla, locho is intentionally soft and moist — do not over-steam."
+      },
+      {
+        "step": 3,
+        "instruction": "While hot, drizzle oil on top and break/crumble loosely with a spoon."
+      },
+      {
+        "step": 4,
+        "instruction": "Serve topped with thick sev, chopped raw onion, garlic chutney, lemon juice, and green chutney."
+      }
+    ],
+    "secretTip": "Locho should be eaten immediately after steaming — it doesn't reheat well. The crumbling and topping is part of the eating ritual.",
+    "tags": [
+      "Street Food",
+      "Surat",
+      "Steamed",
+      "Fermented"
+    ]
+  },
+  {
+    "id": "gujarati-aam-ras",
+    "title": "Aamras",
+    "nativeTitle": "આમ રસ",
+    "cuisine": "Gujarati",
+    "dietary": "Vegetarian",
+    "prepTime": 15,
+    "cookTime": 0,
+    "servings": 4,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1534985137040-5e0e2c9e1c6f?w=800&auto=format&fit=crop&q=80",
+    "description": "Thick, luscious mango pulp delicately spiced with cardamom and saffron — the pride of a Gujarati summer meal, served alongside hot puri.",
+    "ingredients": [
+      {
+        "item": "Ripe Alphonso (Hapus) mangoes",
+        "quantity": 4,
+        "unit": "large"
+      },
+      {
+        "item": "Sugar",
+        "quantity": 2,
+        "unit": "tbsp",
+        "notes": "adjust to sweetness of mangoes"
+      },
+      {
+        "item": "Cardamom powder",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "Saffron strands",
+        "quantity": 10,
+        "unit": "strands",
+        "notes": "soaked in 1 tbsp warm milk"
+      },
+      {
+        "item": "Milk or cream",
+        "quantity": 2,
+        "unit": "tbsp",
+        "notes": "optional, for richness"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Wash mangoes. Squeeze and extract pulp by hand into a large bowl — the traditional way preserves fibre and flavour better than blending."
+      },
+      {
+        "step": 2,
+        "instruction": "Add sugar, cardamom, and saffron milk. Mix well until sugar dissolves."
+      },
+      {
+        "step": 3,
+        "instruction": "Chill for at least 30 minutes before serving.",
+        "tip": "For extra smooth aamras, strain through a sieve after mixing."
+      },
+      {
+        "step": 4,
+        "instruction": "Serve cold in individual bowls alongside fresh hot puris."
+      }
+    ],
+    "secretTip": "Never blend aamras in a mixer — the heat from the blades oxidises the mango and dulls the bright orange colour and fresh flavour.",
+    "tags": [
+      "Summer",
+      "Mango",
+      "Festival",
+      "Dessert",
+      "No Cook"
+    ]
+  },
+  {
+    "id": "gujarati-kathiyawadi-sev-musti",
+    "title": "Sev Mussti",
+    "nativeTitle": "સેવ મુસ્સ્ટી",
+    "cuisine": "Gujarati",
+    "dietary": "Vegetarian",
+    "prepTime": 10,
+    "cookTime": 20,
+    "servings": 4,
+    "difficulty": "Medium",
+    "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800&auto=format&fit=crop&q=80",
+    "description": "A fiery Kathiyawadi dry curry where thick sev is cooked in a tempering of garlic, dried red chillies, and sesame — robust, pungent, and outrageously flavourful.",
+    "ingredients": [
+      {
+        "item": "Thick sev (gathiya)",
+        "quantity": 1.5,
+        "unit": "cups"
+      },
+      {
+        "item": "Garlic cloves",
+        "quantity": 8,
+        "unit": "pcs",
+        "notes": "coarsely pounded"
+      },
+      {
+        "item": "Dried red chillies",
+        "quantity": 4,
+        "unit": "pcs"
+      },
+      {
+        "item": "Sesame seeds",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Oil",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Mustard seeds",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Cumin seeds",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Turmeric",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "Fresh coriander & lemon juice",
+        "quantity": 2,
+        "unit": "tbsp each"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Heat oil. Add mustard, cumin, dried red chillies. Let them crackle."
+      },
+      {
+        "step": 2,
+        "instruction": "Add pounded garlic and sesame seeds. Fry until garlic turns golden.",
+        "tip": "Don't rush the garlic — it should caramelise, not just soften."
+      },
+      {
+        "step": 3,
+        "instruction": "Add turmeric. Toss in sev and mix gently coating it in the tempering for 3-4 minutes on low heat."
+      },
+      {
+        "step": 4,
+        "instruction": "Finish with lemon juice and coriander. Serve hot as a snack or side."
+      }
+    ],
+    "secretTip": "Use Kathiyawadi-style thick sev (not nylon sev) — it holds up to cooking without turning mushy.",
+    "tags": [
+      "Spicy",
+      "Kathiyawadi",
+      "Snack",
+      "Garlic"
+    ]
+  },
+  {
+    "id": "gujarati-rasiya",
+    "title": "Gujarati Rasiya (Kheer)",
+    "nativeTitle": "ગુજરાતી રસિયો",
+    "cuisine": "Gujarati",
+    "dietary": "Vegetarian",
+    "prepTime": 10,
+    "cookTime": 40,
+    "servings": 4,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=800&auto=format&fit=crop&q=80",
+    "description": "A thick, sweetened millet porridge or rice kheer cooked in full-fat milk with jaggery and cardamom — a Gujarati celebration dessert served warm.",
+    "ingredients": [
+      {
+        "item": "Full-fat milk",
+        "quantity": 1,
+        "unit": "litre"
+      },
+      {
+        "item": "Basmati rice or bajra (millet)",
+        "quantity": 0.5,
+        "unit": "cup",
+        "notes": "washed"
+      },
+      {
+        "item": "Jaggery",
+        "quantity": 0.5,
+        "unit": "cup",
+        "notes": "grated"
+      },
+      {
+        "item": "Cardamom powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Saffron",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "item": "Cashews & raisins",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Ghee",
+        "quantity": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Bring milk to boil in a heavy pan. Add washed rice/bajra and cook on low heat stirring regularly for 25-30 minutes until grain is fully cooked and milk reduces."
+      },
+      {
+        "step": 2,
+        "instruction": "Add jaggery, cardamom, and saffron. Stir until jaggery dissolves completely.",
+        "tip": "Add jaggery off heat to prevent milk from curdling."
+      },
+      {
+        "step": 3,
+        "instruction": "In ghee, fry cashews and raisins until golden. Add to kheer."
+      },
+      {
+        "step": 4,
+        "instruction": "Serve warm or chilled as a festival dessert."
+      }
+    ],
+    "secretTip": "Always add jaggery after removing from heat — adding it while boiling may curdle the milk.",
+    "tags": [
+      "Dessert",
+      "Kheer",
+      "Festival",
+      "Winter Warmer"
+    ]
+  },
+  {
+    "id": "gujarati-vatana-nu-shaak",
+    "title": "Vatana Nu Shaak",
+    "nativeTitle": "વટાણા નું શાક",
+    "cuisine": "Gujarati",
+    "dietary": "Vegetarian",
+    "prepTime": 10,
+    "cookTime": 20,
+    "servings": 3,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1574484284002-952d92456975?w=800&auto=format&fit=crop&q=80",
+    "description": "A quick, lightly spiced dry curry of fresh green peas in a coconut-coriander masala — a beloved Gujarati winter staple.",
+    "ingredients": [
+      {
+        "item": "Fresh green peas (vatana)",
+        "quantity": 2,
+        "unit": "cups",
+        "notes": "shelled"
+      },
+      {
+        "item": "Fresh grated coconut",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Fresh coriander",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Green chillies",
+        "quantity": 2,
+        "unit": "pcs"
+      },
+      {
+        "item": "Ginger",
+        "quantity": 0.5,
+        "unit": "inch"
+      },
+      {
+        "item": "Oil",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Mustard seeds, cumin, hing",
+        "quantity": 1,
+        "unit": "tsp each"
+      },
+      {
+        "item": "Lemon juice",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Sugar",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Grind coconut, coriander, green chilli, and ginger into a coarse green masala paste."
+      },
+      {
+        "step": 2,
+        "instruction": "Heat oil, splutter mustard, cumin, and hing. Add green peas and sauté for 3-4 minutes."
+      },
+      {
+        "step": 3,
+        "instruction": "Add the green masala paste, salt, sugar. Mix and cook covered for 8-10 minutes.",
+        "tip": "A sprinkle of water prevents burning — the peas steam-cook in their own moisture."
+      },
+      {
+        "step": 4,
+        "instruction": "Finish with lemon juice. Serve with chapati or as a side."
+      }
+    ],
+    "secretTip": "The secret is fresh coconut — desiccated coconut won't give the same sweetness and moisture.",
+    "tags": [
+      "Winter",
+      "Peas",
+      "Quick",
+      "Dry Curry"
+    ]
+  },
+  {
+    "id": "gujarati-gathiya",
+    "title": "Gathiya",
+    "nativeTitle": "ગાઠિયા",
+    "cuisine": "Gujarati",
+    "dietary": "Vegetarian",
+    "prepTime": 20,
+    "cookTime": 20,
+    "servings": 6,
+    "difficulty": "Medium",
+    "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d6?w=800&auto=format&fit=crop&q=80",
+    "description": "Crispy, melt-in-mouth Gujarati chickpea flour fritters seasoned with ajwain — the most iconic Gujarati tea-time snack, sold by weight at every Gujarati farsan shop.",
+    "ingredients": [
+      {
+        "item": "Besan (chickpea flour)",
+        "quantity": 2,
+        "unit": "cups",
+        "notes": "sifted"
+      },
+      {
+        "item": "Ajwain (carom seeds)",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Papad khar (or baking soda)",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "Oil",
+        "quantity": 3,
+        "unit": "tbsp",
+        "notes": "for moin (in dough)"
+      },
+      {
+        "item": "Oil",
+        "quantity": 500,
+        "unit": "ml",
+        "notes": "for deep frying"
+      },
+      {
+        "item": "Turmeric",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "item": "Salt",
+        "quantity": 1,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Mix besan, ajwain, turmeric, salt, papad khar. Add hot oil as moin and rub into flour until it holds when pressed."
+      },
+      {
+        "step": 2,
+        "instruction": "Add water gradually and knead into a stiff, non-sticky dough."
+      },
+      {
+        "step": 3,
+        "instruction": "Push dough through a sev/gathiya maker (mould with star-shaped disc) directly into medium-hot oil.",
+        "tip": "Oil temperature should be 160°C — too hot makes gathiya dark; too cool makes it oily."
+      },
+      {
+        "step": 4,
+        "instruction": "Fry in batches, turning gently until pale golden and crisp. Drain and cool. Store in an airtight jar."
+      }
+    ],
+    "secretTip": "Papad khar (edible alkaline salt) is the authentic secret ingredient that gives gathiya its characteristic lightness and crunch.",
+    "tags": [
+      "Farsan",
+      "Snack",
+      "Chai Time",
+      "Store-able"
+    ]
+  },
+  {
+    "id": "gujarati-chaas",
+    "title": "Gujarati Masala Chaas",
+    "nativeTitle": "ગુજરાતી મસાલા છાસ",
+    "cuisine": "Gujarati",
+    "dietary": "Vegetarian",
+    "prepTime": 5,
+    "cookTime": 0,
+    "servings": 4,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=800&auto=format&fit=crop&q=80",
+    "description": "Chilled spiced buttermilk with ginger, green chilli, cumin, and curry leaves — the quintessential Gujarati digestive drink served at every meal.",
+    "ingredients": [
+      {
+        "item": "Fresh curd (yogurt)",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Cold water",
+        "quantity": 2.5,
+        "unit": "cups"
+      },
+      {
+        "item": "Ginger",
+        "quantity": 0.5,
+        "unit": "inch",
+        "notes": "grated"
+      },
+      {
+        "item": "Green chilli",
+        "quantity": 1,
+        "unit": "pc",
+        "notes": "finely minced"
+      },
+      {
+        "item": "Roasted cumin powder",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "Fresh coriander",
+        "quantity": 2,
+        "unit": "tbsp",
+        "notes": "chopped"
+      },
+      {
+        "item": "Curry leaves",
+        "quantity": 6,
+        "unit": "leaves",
+        "notes": "optional"
+      },
+      {
+        "item": "Black salt (kala namak)",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Churn curd with water in a blender or by hand until frothy and smooth."
+      },
+      {
+        "step": 2,
+        "instruction": "Add ginger, green chilli, cumin powder, black salt, and coriander. Stir well."
+      },
+      {
+        "step": 3,
+        "instruction": "Taste and adjust salt and spice. Chill before serving."
+      },
+      {
+        "step": 4,
+        "instruction": "Pour into tall glasses over ice. Garnish with a curry leaf or coriander sprig."
+      }
+    ],
+    "secretTip": "Black salt (kala namak) is the essential ingredient — it adds that distinct umami-sulphur note that separates masala chaas from plain buttermilk.",
+    "tags": [
+      "Drink",
+      "Digestive",
+      "Summer",
+      "No Cook",
+      "Quick"
+    ]
+  },
+  {
+    "id": "gujarati-patra",
+    "title": "Patra (Alu Vadi)",
+    "nativeTitle": "પાત્રા",
+    "cuisine": "Gujarati",
+    "dietary": "Vegetarian",
+    "prepTime": 30,
+    "cookTime": 25,
+    "servings": 4,
+    "difficulty": "Medium",
+    "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d6?w=800&auto=format&fit=crop&q=80",
+    "description": "Colocasia (arvi) leaves spread with spiced besan paste, rolled, steamed, and then shallow-fried until crispy — an irresistible Gujarati-Maharashtrian snack.",
+    "ingredients": [
+      {
+        "item": "Colocasia (arvi/alu) leaves",
+        "quantity": 8,
+        "unit": "large leaves"
+      },
+      {
+        "item": "Besan (chickpea flour)",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Tamarind paste",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Jaggery",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Red chilli powder",
+        "quantity": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "Turmeric",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "Sesame seeds",
+        "quantity": 2,
+        "unit": "tbsp",
+        "notes": "for tempering"
+      },
+      {
+        "item": "Oil",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Fresh coconut & coriander",
+        "quantity": 3,
+        "unit": "tbsp each",
+        "notes": "for garnish"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Mix besan, tamarind, jaggery, chilli, turmeric, salt, and water into a thick spreadable paste."
+      },
+      {
+        "step": 2,
+        "instruction": "Wash and dry arvi leaves. Lay flat (vein side up). Spread paste thinly. Stack 2-3 leaves and roll tightly from the pointed end."
+      },
+      {
+        "step": 3,
+        "instruction": "Steam rolls for 20 minutes until set. Cool and slice into 1-inch rounds."
+      },
+      {
+        "step": 4,
+        "instruction": "Shallow-fry slices in oil until crisp. Temper with sesame seeds and dried chilli. Garnish with coconut and coriander."
+      }
+    ],
+    "secretTip": "Tamarind neutralises the oxalic acid in arvi leaves that causes throat itch — always include enough tamarind in the paste.",
+    "tags": [
+      "Snack",
+      "Steamed",
+      "Fried",
+      "Arvi Leaves"
+    ]
+  },
+  {
+    "id": "gujarati-dudhi-halwa",
+    "title": "Dudhi Halwa",
+    "nativeTitle": "દૂધી હલવો",
+    "cuisine": "Gujarati",
+    "dietary": "Vegetarian",
+    "prepTime": 15,
+    "cookTime": 45,
+    "servings": 6,
+    "difficulty": "Medium",
+    "image": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=800&auto=format&fit=crop&q=80",
+    "description": "Grated bottle gourd slow-cooked in full-fat milk with sugar, ghee, and cardamom until it transforms into a luscious, fudgy halwa — a popular Gujarati celebration sweet.",
+    "ingredients": [
+      {
+        "item": "Bottle gourd (lauki/dudhi)",
+        "quantity": 500,
+        "unit": "g",
+        "notes": "grated"
+      },
+      {
+        "item": "Full-fat milk",
+        "quantity": 500,
+        "unit": "ml"
+      },
+      {
+        "item": "Sugar",
+        "quantity": 0.75,
+        "unit": "cup"
+      },
+      {
+        "item": "Ghee",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Cardamom powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Cashews & pistachios",
+        "quantity": 3,
+        "unit": "tbsp",
+        "notes": "sliced"
+      },
+      {
+        "item": "Mawa (khoya)",
+        "quantity": 50,
+        "unit": "g",
+        "notes": "optional, for richness"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Squeeze grated dudhi to remove excess water (save this liquid for drinking — it's nutritious)."
+      },
+      {
+        "step": 2,
+        "instruction": "Cook squeezed dudhi in milk on medium heat, stirring often until milk is fully absorbed (about 20-25 minutes)."
+      },
+      {
+        "step": 3,
+        "instruction": "Add ghee and cook for 5 more minutes. Add sugar and mawa if using. Cook until it leaves the pan sides and comes together."
+      },
+      {
+        "step": 4,
+        "instruction": "Add cardamom. Garnish with fried nuts. Serve warm."
+      }
+    ],
+    "secretTip": "Squeezing out the dudhi water is crucial — if skipped, the halwa becomes watery and takes much longer to cook.",
+    "tags": [
+      "Halwa",
+      "Dessert",
+      "Festive",
+      "Winter"
+    ]
+  },
+  {
+    "id": "gujarati-farsi-puri",
+    "title": "Farsi Puri",
+    "nativeTitle": "ફર્સી પૂરી",
+    "cuisine": "Gujarati",
+    "dietary": "Vegetarian",
+    "prepTime": 20,
+    "cookTime": 25,
+    "servings": 6,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=800&auto=format&fit=crop&q=80",
+    "description": "Crispy, flaky deep-fried Diwali snack biscuits made with maida, ghee, and a hint of pepper — a classic Gujarati festive farsan that lasts for weeks.",
+    "ingredients": [
+      {
+        "item": "All-purpose flour (maida)",
+        "quantity": 2,
+        "unit": "cups"
+      },
+      {
+        "item": "Ghee",
+        "quantity": 0.33,
+        "unit": "cup",
+        "notes": "warm, for moin"
+      },
+      {
+        "item": "Black pepper powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Cumin seeds",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Salt",
+        "quantity": 0.75,
+        "unit": "tsp"
+      },
+      {
+        "item": "Oil",
+        "quantity": 500,
+        "unit": "ml",
+        "notes": "for deep frying"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Mix flour, salt, pepper, cumin. Add warm ghee and rub until it resembles crumbs and holds when pressed."
+      },
+      {
+        "step": 2,
+        "instruction": "Add cold water gradually. Knead into stiff dough. Rest for 15 minutes."
+      },
+      {
+        "step": 3,
+        "instruction": "Roll dough thinly. Prick all over with a fork (prevents puffing). Cut into rounds or rectangles.",
+        "tip": "The more you prick, the crispier the puri."
+      },
+      {
+        "step": 4,
+        "instruction": "Deep fry in medium oil (150°C) on low-medium heat until pale golden and crisp. Drain and cool before storing."
+      }
+    ],
+    "secretTip": "Fry on LOW heat — slow frying dries out the puri completely, making it snap-crispy and long-lasting.",
+    "tags": [
+      "Diwali",
+      "Farsan",
+      "Snack",
+      "Store-able",
+      "Crispy"
+    ]
+  },
+  {
+    "id": "gujarati-trevti-dal",
+    "title": "Trevti Dal",
+    "nativeTitle": "ત્રેવટી દાળ",
+    "cuisine": "Gujarati",
+    "dietary": "Pure Jain",
+    "prepTime": 10,
+    "cookTime": 25,
+    "servings": 4,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800&auto=format&fit=crop&q=80",
+    "description": "A three-lentil Gujarati dal (toor, moong, and chana) cooked with jaggery and tamarind — wholesome, mildly sweet-tangy and deeply nourishing.",
+    "ingredients": [
+      {
+        "item": "Toor dal",
+        "quantity": 0.33,
+        "unit": "cup"
+      },
+      {
+        "item": "Moong dal (split)",
+        "quantity": 0.33,
+        "unit": "cup"
+      },
+      {
+        "item": "Chana dal",
+        "quantity": 0.33,
+        "unit": "cup"
+      },
+      {
+        "item": "Jaggery",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Tamarind pulp",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Ghee",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Mustard seeds, cumin, hing",
+        "quantity": 1,
+        "unit": "tsp each"
+      },
+      {
+        "item": "Green chillies & ginger",
+        "quantity": 2,
+        "unit": "pcs & 1 inch"
+      },
+      {
+        "item": "Curry leaves",
+        "quantity": 10,
+        "unit": "leaves"
+      },
+      {
+        "item": "Turmeric, red chilli",
+        "quantity": 0.5,
+        "unit": "tsp each"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Pressure cook all three dals together for 3-4 whistles until very soft. Mash well."
+      },
+      {
+        "step": 2,
+        "instruction": "Add water to desired consistency. Add jaggery, tamarind, salt. Bring to simmer."
+      },
+      {
+        "step": 3,
+        "instruction": "Prepare ghee tadka with mustard, cumin, hing, green chilli, ginger, and curry leaves."
+      },
+      {
+        "step": 4,
+        "instruction": "Pour hot tadka into dal. Simmer together for 5 minutes. Serve with rice and rotli."
+      }
+    ],
+    "secretTip": "Each of the three dals cooks at different speeds — soak chana dal for 1 hour beforehand for all three to cook evenly together.",
+    "tags": [
+      "Dal",
+      "Three Lentil",
+      "Jain",
+      "Everyday",
+      "Protein"
+    ]
+  },
+  {
+    "id": "gujarati-dabeli",
+    "title": "Kutchi Dabeli",
+    "nativeTitle": "કચ્છી દાબેલી",
+    "cuisine": "Gujarati",
+    "dietary": "Vegetarian",
+    "prepTime": 20,
+    "cookTime": 15,
+    "servings": 4,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1626200419199-391ae4be7a41?w=800&auto=format&fit=crop&q=80",
+    "description": "Kutch's iconic spiced mashed potato filling in a toasted pav, layered with pomegranate, nylon sev, and three chutneys — the ultimate Gujarati street burger.",
+    "ingredients": [
+      {
+        "item": "Boiled potatoes",
+        "quantity": 4,
+        "unit": "large",
+        "notes": "mashed"
+      },
+      {
+        "item": "Dabeli masala",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Tamarind-date chutney",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Green chutney",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Garlic red chilli chutney",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Pav buns",
+        "quantity": 4,
+        "unit": "pcs"
+      },
+      {
+        "item": "Pomegranate seeds",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Nylon sev",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "item": "Butter",
+        "quantity": 2,
+        "unit": "tbsp",
+        "notes": "for toasting pav"
+      },
+      {
+        "item": "Roasted peanuts",
+        "quantity": 3,
+        "unit": "tbsp"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Mix mashed potatoes with dabeli masala, salt, and 1 tbsp tamarind-date chutney. The filling should be slightly sweet-spicy."
+      },
+      {
+        "step": 2,
+        "instruction": "Toast pav buns with butter on a hot tawa until golden and crisp."
+      },
+      {
+        "step": 3,
+        "instruction": "Spread all three chutneys on the pav. Stuff generously with the potato filling."
+      },
+      {
+        "step": 4,
+        "instruction": "Top with pomegranate, peanuts, and sev. Close and press the pav firmly. Serve immediately.",
+        "tip": "The pomegranate is non-negotiable — it provides the bursts of sweetness that makes dabeli so addictive."
+      }
+    ],
+    "secretTip": "Authentic dabeli masala (from Mandvi, Kutch) is very different from generic chat masala — look for it online or at Gujarati grocery stores.",
+    "tags": [
+      "Street Food",
+      "Kutch",
+      "Pav",
+      "Chutney"
+    ]
+  },
+  {
+    "id": "gujarati-basundi",
+    "title": "Basundi",
+    "nativeTitle": "બાસુન્ડી",
+    "cuisine": "Gujarati",
+    "dietary": "Vegetarian",
+    "prepTime": 5,
+    "cookTime": 50,
+    "servings": 4,
+    "difficulty": "Medium",
+    "image": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=800&auto=format&fit=crop&q=80",
+    "description": "Thick, creamy reduced milk sweetened with sugar and flavoured with cardamom and saffron — a Gujarati festive dessert served chilled, often alongside pooris.",
+    "ingredients": [
+      {
+        "item": "Full-fat milk",
+        "quantity": 1.5,
+        "unit": "litres"
+      },
+      {
+        "item": "Sugar",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "item": "Cardamom powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Saffron strands",
+        "quantity": 0.25,
+        "unit": "tsp",
+        "notes": "soaked in warm milk"
+      },
+      {
+        "item": "Pistachios & almonds",
+        "quantity": 3,
+        "unit": "tbsp",
+        "notes": "slivered"
+      },
+      {
+        "item": "Rose water",
+        "quantity": 1,
+        "unit": "tsp",
+        "notes": "optional"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Bring milk to a boil in a wide heavy-bottomed pan. Reduce heat and simmer, stirring frequently, for 35-40 minutes until milk reduces to about half and thickens.",
+        "tip": "Keep scraping the cream (malai) from sides back into the milk — this creates the characteristic texture."
+      },
+      {
+        "step": 2,
+        "instruction": "Add sugar and stir until dissolved. Continue cooking 5 more minutes."
+      },
+      {
+        "step": 3,
+        "instruction": "Add saffron milk, cardamom, rose water. Remove from heat."
+      },
+      {
+        "step": 4,
+        "instruction": "Garnish with slivered nuts. Chill for 2-3 hours before serving."
+      }
+    ],
+    "secretTip": "Never wash the pan between stirring — allow milk solids to form on the base and then incorporate them back. This is what makes basundi rich and thick.",
+    "tags": [
+      "Dessert",
+      "Festive",
+      "Milk Based",
+      "Chilled",
+      "Diwali"
+    ]
+  },
+  {
+    "id": "marathi-puran-poli",
+    "title": "Puran Poli",
+    "nativeTitle": "पुरण पोळी",
+    "cuisine": "Marathi",
+    "dietary": "Vegetarian",
+    "prepTime": 30,
+    "cookTime": 40,
+    "servings": 6,
+    "difficulty": "Medium",
+    "image": "https://images.unsplash.com/photo-1574484284002-952d92456975?w=800&auto=format&fit=crop&q=80",
+    "description": "Maharashtra's most beloved festival flatbread — a thin, golden outer layer stuffed with sweetened chana dal and jaggery filling, served warm with ghee and aamras.",
+    "ingredients": [
+      {
+        "item": "Chana dal (split chickpeas)",
+        "quantity": 1,
+        "unit": "cup",
+        "notes": "cooked until soft"
+      },
+      {
+        "item": "Jaggery (gul)",
+        "quantity": 0.75,
+        "unit": "cup",
+        "notes": "grated"
+      },
+      {
+        "item": "Cardamom powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Nutmeg powder",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "item": "Whole wheat flour (atta)",
+        "quantity": 2,
+        "unit": "cups",
+        "notes": "for dough"
+      },
+      {
+        "item": "Oil or ghee",
+        "quantity": 3,
+        "unit": "tbsp",
+        "notes": "for dough"
+      },
+      {
+        "item": "Turmeric",
+        "quantity": 0.25,
+        "unit": "tsp",
+        "notes": "optional, for colour"
+      },
+      {
+        "item": "Ghee",
+        "quantity": 4,
+        "unit": "tbsp",
+        "notes": "for serving"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Drain cooked chana dal. Mash with jaggery in a pan on low heat until jaggery melts and mixture comes together as a dry ball (puran). Add cardamom and nutmeg. Cool completely."
+      },
+      {
+        "step": 2,
+        "instruction": "Knead soft, pliable dough with atta, oil, turmeric, and water. Rest 20 minutes."
+      },
+      {
+        "step": 3,
+        "instruction": "Divide dough and puran into equal balls. Flatten dough, place puran ball inside, seal completely.",
+        "tip": "The outer dough ball should be slightly larger than the puran to enclose it without tearing."
+      },
+      {
+        "step": 4,
+        "instruction": "Roll gently into thin rounds. Cook on a hot tawa with ghee until golden spots appear on both sides. Serve hot with ghee."
+      }
+    ],
+    "secretTip": "Cook the puran (dal-jaggery mixture) until it is completely dry — any moisture will make the poli tear while rolling.",
+    "tags": [
+      "Festival",
+      "Holi",
+      "Gudhi Padwa",
+      "Sweet Flatbread",
+      "Traditional"
+    ]
+  },
+  {
+    "id": "marathi-varan-bhaat",
+    "title": "Varan Bhaat",
+    "nativeTitle": "वरण भात",
+    "cuisine": "Marathi",
+    "dietary": "Vegetarian",
+    "prepTime": 10,
+    "cookTime": 20,
+    "servings": 4,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800&auto=format&fit=crop&q=80",
+    "description": "Maharashtra's everyday soul food — simple toor dal tempered with ghee and cumin served over hot steamed rice with a squeeze of lemon, the ultimate comfort meal.",
+    "ingredients": [
+      {
+        "item": "Toor dal",
+        "quantity": 1,
+        "unit": "cup",
+        "notes": "pressure cooked"
+      },
+      {
+        "item": "Steamed rice (bhaat)",
+        "quantity": 2,
+        "unit": "cups"
+      },
+      {
+        "item": "Ghee",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Cumin seeds (jeera)",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Asafoetida (hing)",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "item": "Green chillies",
+        "quantity": 2,
+        "unit": "pcs",
+        "notes": "slit"
+      },
+      {
+        "item": "Jaggery",
+        "quantity": 1,
+        "unit": "tsp",
+        "notes": "optional"
+      },
+      {
+        "item": "Lemon juice",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Fresh coriander",
+        "quantity": 2,
+        "unit": "tbsp"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Pressure cook toor dal with turmeric until completely mushy. Whisk smooth with water to desired consistency."
+      },
+      {
+        "step": 2,
+        "instruction": "Bring dal to simmer in a pan. Add salt and optional jaggery."
+      },
+      {
+        "step": 3,
+        "instruction": "Heat ghee. Add cumin seeds, hing, and green chillies. Let crackle for 30 seconds. Pour tadka into dal."
+      },
+      {
+        "step": 4,
+        "instruction": "Finish with lemon juice and coriander. Serve over hot steamed rice with extra ghee."
+      }
+    ],
+    "secretTip": "The varan should be runnier than you think — it needs to coat and mingle with the rice grains when poured over.",
+    "tags": [
+      "Everyday",
+      "Comfort Food",
+      "Dal Rice",
+      "Simple"
+    ]
+  },
+  {
+    "id": "marathi-misal-pav",
+    "title": "Kolhapuri Misal Pav",
+    "nativeTitle": "कोल्हापूरी मिसळ पाव",
+    "cuisine": "Marathi",
+    "dietary": "Vegetarian",
+    "prepTime": 20,
+    "cookTime": 30,
+    "servings": 4,
+    "difficulty": "Medium",
+    "image": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=800&auto=format&fit=crop&q=80",
+    "description": "Maharashtra's fiery-red sprouted moth bean curry topped with a crunchy farsan, raw onion, and lemon, served with soft pav — a breakfast that wakes you up completely.",
+    "ingredients": [
+      {
+        "item": "Sprouted moth beans (matki)",
+        "quantity": 1.5,
+        "unit": "cups"
+      },
+      {
+        "item": "Onions",
+        "quantity": 2,
+        "unit": "medium",
+        "notes": "1 for curry, 1 for garnish"
+      },
+      {
+        "item": "Tomatoes",
+        "quantity": 2,
+        "unit": "medium"
+      },
+      {
+        "item": "Kolhapuri masala",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Coconut (grated or dry)",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Oil",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Garlic-ginger paste",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Farsan / chivda mix",
+        "quantity": 0.5,
+        "unit": "cup",
+        "notes": "for topping"
+      },
+      {
+        "item": "Pav buns",
+        "quantity": 4,
+        "unit": "pcs"
+      },
+      {
+        "item": "Lemon wedges & fresh coriander",
+        "quantity": 1,
+        "unit": "tbsp each"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Cook sprouted matki in salted water until just tender (not mushy). Drain and set aside."
+      },
+      {
+        "step": 2,
+        "instruction": "Roast dry coconut until brown. Blend with fried onion-tomato into a fine paste."
+      },
+      {
+        "step": 3,
+        "instruction": "Heat oil. Add garlic-ginger paste, then the onion-tomato-coconut paste. Cook until oil separates. Add Kolhapuri masala and salt.",
+        "tip": "Kolhapuri misal gets its heat from both the masala and dried red chillies — Kolhapuri masala is not optional."
+      },
+      {
+        "step": 4,
+        "instruction": "Add matki and water to make a thick spicy gravy (kat). Simmer 10 minutes. Serve in bowls topped with farsan, raw onion, lemon, and coriander. Serve pav on the side."
+      }
+    ],
+    "secretTip": "Misal has two components: the matki curry (usal) and the spicy thin gravy (kat). Some shops serve them separately — pour kat over the usal at the table for the authentic experience.",
+    "tags": [
+      "Breakfast",
+      "Street Food",
+      "Spicy",
+      "Kolhapuri",
+      "Maharashtra"
+    ]
+  },
+  {
+    "id": "marathi-thalipeeth",
+    "title": "Thalipeeth",
+    "nativeTitle": "थालीपीठ",
+    "cuisine": "Marathi",
+    "dietary": "Vegetarian",
+    "prepTime": 15,
+    "cookTime": 20,
+    "servings": 3,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=800&auto=format&fit=crop&q=80",
+    "description": "A thick, hearty Maharashtrian multigrain pancake made from bhajani flour (roasted multi-grain mix) with vegetables, spices, and sesame — crispy outside, soft inside.",
+    "ingredients": [
+      {
+        "item": "Bhajani flour (multi-grain mix)",
+        "quantity": 2,
+        "unit": "cups",
+        "notes": "rice+wheat+jowar+bajra+chana ground"
+      },
+      {
+        "item": "Onion",
+        "quantity": 1,
+        "unit": "medium",
+        "notes": "finely chopped"
+      },
+      {
+        "item": "Green chillies",
+        "quantity": 2,
+        "unit": "pcs",
+        "notes": "finely chopped"
+      },
+      {
+        "item": "Fresh coriander",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Cumin seeds",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Sesame seeds",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Red chilli powder, coriander powder",
+        "quantity": 1,
+        "unit": "tsp each"
+      },
+      {
+        "item": "Oil",
+        "quantity": 3,
+        "unit": "tbsp",
+        "notes": "for cooking"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Mix bhajani flour with onion, coriander, chillies, spices, sesame, and salt. Add enough water to make a soft but firm dough."
+      },
+      {
+        "step": 2,
+        "instruction": "Wet your palm and flatten dough directly on a hot oiled tawa into a thick round (don't use rolling pin).",
+        "tip": "The palm-patting technique is traditional — it creates the characteristic rustic texture."
+      },
+      {
+        "step": 3,
+        "instruction": "Make a small hole in the centre. Drizzle oil around edges and in the hole. Cover and cook on medium heat for 4-5 minutes."
+      },
+      {
+        "step": 4,
+        "instruction": "Flip and cook the other side until crispy. Serve with thick curd (dahi), loni (white butter), or thecha."
+      }
+    ],
+    "secretTip": "Bhajani flour must be freshly roasted and ground — pre-made or stale flour will not give the same flavour depth.",
+    "tags": [
+      "Breakfast",
+      "Multigrain",
+      "Healthy",
+      "Traditional Maharashtra"
+    ]
+  },
+  {
+    "id": "marathi-ukadiche-modak",
+    "title": "Ukadiche Modak",
+    "nativeTitle": "उकडीचे मोदक",
+    "cuisine": "Marathi",
+    "dietary": "Vegetarian",
+    "prepTime": 40,
+    "cookTime": 15,
+    "servings": 4,
+    "difficulty": "Expert",
+    "image": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=800&auto=format&fit=crop&q=80",
+    "description": "Lord Ganesha's favourite offering — steamed rice flour dumplings with a coconut-jaggery-cardamom filling, pleated into the iconic modak shape. Made especially during Ganesh Chaturthi.",
+    "ingredients": [
+      {
+        "item": "Rice flour (ukad)",
+        "quantity": 1.5,
+        "unit": "cups",
+        "notes": "fine"
+      },
+      {
+        "item": "Fresh grated coconut",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Jaggery",
+        "quantity": 0.75,
+        "unit": "cup",
+        "notes": "grated"
+      },
+      {
+        "item": "Cardamom powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Ghee",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Hot water",
+        "quantity": 1.25,
+        "unit": "cups",
+        "notes": "for rice flour dough"
+      },
+      {
+        "item": "Poppy seeds (khus khus)",
+        "quantity": 1,
+        "unit": "tbsp",
+        "notes": "optional"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Prepare filling: cook grated coconut with jaggery on low heat until jaggery melts and mixture comes together (5-7 min). Add cardamom. Cool."
+      },
+      {
+        "step": 2,
+        "instruction": "Prepare rice dough: bring water and ghee to boil. Add rice flour, stir quickly off heat into a dough. Cover and rest 5 minutes. Knead when warm."
+      },
+      {
+        "step": 3,
+        "instruction": "Flatten small dough balls into thin rounds on greased palm. Place filling in centre. Gather edges and pleat into 15-20 folds to form the iconic modak peak shape.",
+        "tip": "Keep hands lightly greased throughout — dough sticks and tears if dry."
+      },
+      {
+        "step": 4,
+        "instruction": "Steam pleated modaks for 10-12 minutes until shiny. Serve with ghee."
+      }
+    ],
+    "secretTip": "The rice dough must be worked while warm — if it cools and hardens it becomes unworkable. Keep the dough covered with a damp cloth throughout.",
+    "tags": [
+      "Ganesh Chaturthi",
+      "Steamed",
+      "Coconut",
+      "Festival",
+      "Sacred"
+    ]
+  },
+  {
+    "id": "marathi-kande-pohe",
+    "title": "Kande Pohe",
+    "nativeTitle": "कांदे पोहे",
+    "cuisine": "Marathi",
+    "dietary": "Vegetarian",
+    "prepTime": 10,
+    "cookTime": 15,
+    "servings": 3,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800&auto=format&fit=crop&q=80",
+    "description": "Maharashtra's quintessential morning breakfast — flattened rice (pohe) tossed with onion, mustard, curry leaves, turmeric, and lemon, garnished with coriander and sev.",
+    "ingredients": [
+      {
+        "item": "Thick pohe (flattened rice)",
+        "quantity": 2,
+        "unit": "cups"
+      },
+      {
+        "item": "Onion (kanda)",
+        "quantity": 2,
+        "unit": "medium",
+        "notes": "finely chopped"
+      },
+      {
+        "item": "Green chillies",
+        "quantity": 2,
+        "unit": "pcs",
+        "notes": "chopped"
+      },
+      {
+        "item": "Oil",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Mustard seeds",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Curry leaves",
+        "quantity": 10,
+        "unit": "leaves"
+      },
+      {
+        "item": "Turmeric",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "Sugar",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Lemon juice",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Fresh coriander & sev",
+        "quantity": 3,
+        "unit": "tbsp each"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Rinse pohe in a colander under running water. Drain and fluff. Mix in salt, turmeric, and sugar gently. Rest for 5 minutes."
+      },
+      {
+        "step": 2,
+        "instruction": "Heat oil. Add mustard seeds. When they splutter, add curry leaves and green chillies. Add onions and fry until translucent."
+      },
+      {
+        "step": 3,
+        "instruction": "Add seasoned pohe. Mix gently on low heat for 3-4 minutes without breaking grains.",
+        "tip": "Never stir vigorously — pohe break easily. Use a folding motion with a spatula."
+      },
+      {
+        "step": 4,
+        "instruction": "Finish with lemon juice. Garnish with coriander and nylon sev. Serve immediately."
+      }
+    ],
+    "secretTip": "Thick pohe are essential — thin pohe turn mushy. And they should be just damp after rinsing, not soaked or waterlogged.",
+    "tags": [
+      "Breakfast",
+      "Quick",
+      "Maharashtra",
+      "Morning",
+      "Poha"
+    ]
+  },
+  {
+    "id": "marathi-sol-kadhi",
+    "title": "Sol Kadhi",
+    "nativeTitle": "सोल कढी",
+    "cuisine": "Marathi",
+    "dietary": "Vegetarian",
+    "prepTime": 20,
+    "cookTime": 0,
+    "servings": 4,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=800&auto=format&fit=crop&q=80",
+    "description": "A stunning pink digestive drink from the Konkan coast — made from kokum (sol) and coconut milk with garlic and cumin. Served chilled as a digestive after a heavy meal.",
+    "ingredients": [
+      {
+        "item": "Kokum (Garcinia indica)",
+        "quantity": 10,
+        "unit": "petals",
+        "notes": "dried"
+      },
+      {
+        "item": "Warm water",
+        "quantity": 0.5,
+        "unit": "cup",
+        "notes": "for soaking kokum"
+      },
+      {
+        "item": "Fresh coconut milk",
+        "quantity": 2,
+        "unit": "cups",
+        "notes": "thick"
+      },
+      {
+        "item": "Garlic cloves",
+        "quantity": 3,
+        "unit": "pcs",
+        "notes": "minced finely"
+      },
+      {
+        "item": "Green chillies",
+        "quantity": 1,
+        "unit": "pc",
+        "notes": "finely chopped"
+      },
+      {
+        "item": "Cumin powder",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "Fresh coriander",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Soak kokum in warm water for 15-20 minutes. Squeeze and extract all the deep red juice. Discard petals."
+      },
+      {
+        "step": 2,
+        "instruction": "Mix kokum extract with coconut milk. The mixture turns pink instantly."
+      },
+      {
+        "step": 3,
+        "instruction": "Add minced garlic, green chilli, cumin powder, salt, and coriander. Stir well.",
+        "tip": "Do not cook sol kadhi — heat will break the coconut milk and ruin the colour."
+      },
+      {
+        "step": 4,
+        "instruction": "Chill for 30 minutes. Serve cold in small glasses as a digestive after meals."
+      }
+    ],
+    "secretTip": "Fresh coconut milk (not canned) makes a world of difference in sol kadhi — the drink should be velvety and bright pink, not dull.",
+    "tags": [
+      "Konkan",
+      "Digestive",
+      "Drink",
+      "No Cook",
+      "Pink",
+      "Kokum"
+    ]
+  },
+  {
+    "id": "marathi-bharli-vangi",
+    "title": "Bharli Vangi",
+    "nativeTitle": "भरली वांगी",
+    "cuisine": "Marathi",
+    "dietary": "Vegetarian",
+    "prepTime": 20,
+    "cookTime": 30,
+    "servings": 4,
+    "difficulty": "Medium",
+    "image": "https://images.unsplash.com/photo-1626200419199-391ae4be7a41?w=800&auto=format&fit=crop&q=80",
+    "description": "Small brinjals stuffed with a dry peanut-coconut-sesame spiced masala, then cooked in their own juices — a Maharashtrian masterpiece of balanced spice.",
+    "ingredients": [
+      {
+        "item": "Small brinjals (baby eggplants)",
+        "quantity": 8,
+        "unit": "pcs",
+        "notes": "slit into 4 criss-cross"
+      },
+      {
+        "item": "Roasted peanuts",
+        "quantity": 0.5,
+        "unit": "cup",
+        "notes": "coarsely ground"
+      },
+      {
+        "item": "Dry grated coconut",
+        "quantity": 3,
+        "unit": "tbsp",
+        "notes": "roasted"
+      },
+      {
+        "item": "Sesame seeds",
+        "quantity": 2,
+        "unit": "tbsp",
+        "notes": "roasted"
+      },
+      {
+        "item": "Kanda lasun masala",
+        "quantity": 2,
+        "unit": "tbsp",
+        "notes": "Maharashtrian masala"
+      },
+      {
+        "item": "Jaggery",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Tamarind paste",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Oil",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Mustard seeds, cumin",
+        "quantity": 1,
+        "unit": "tsp each"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Mix peanuts, coconut, sesame, kanda lasun masala, jaggery, tamarind, salt into a dry stuffing mix."
+      },
+      {
+        "step": 2,
+        "instruction": "Slit brinjals from base into 4 (keeping stem intact). Stuff each firmly with the masala."
+      },
+      {
+        "step": 3,
+        "instruction": "Heat oil in a broad kadai. Add mustard and cumin. Place stuffed brinjals gently. Cook covered on low heat for 15 minutes.",
+        "tip": "Turn brinjals gently every 5 minutes to cook all sides without breaking them."
+      },
+      {
+        "step": 4,
+        "instruction": "Sprinkle remaining stuffing masala. Cover and cook 10 more minutes until brinjals are completely tender. Serve with bhakri or rice."
+      }
+    ],
+    "secretTip": "Kanda lasun masala (onion-garlic spice mix specific to Maharashtra) is the soul of this dish — do not substitute with generic masala.",
+    "tags": [
+      "Brinjal",
+      "Stuffed",
+      "Maharashtrian",
+      "Spicy"
+    ]
+  },
+  {
+    "id": "marathi-shrikhand",
+    "title": "Shrikhand",
+    "nativeTitle": "श्रीखंड",
+    "cuisine": "Marathi",
+    "dietary": "Vegetarian",
+    "prepTime": 480,
+    "cookTime": 0,
+    "servings": 4,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=800&auto=format&fit=crop&q=80",
+    "description": "Thick strained yogurt sweetened with powdered sugar and laced with saffron and cardamom — Maharashtra and Gujarat's most beloved creamy dessert, served with puri.",
+    "ingredients": [
+      {
+        "item": "Full-fat curd (yogurt)",
+        "quantity": 500,
+        "unit": "g",
+        "notes": "hung overnight"
+      },
+      {
+        "item": "Powdered sugar",
+        "quantity": 0.5,
+        "unit": "cup",
+        "notes": "sieved"
+      },
+      {
+        "item": "Saffron strands",
+        "quantity": 0.25,
+        "unit": "tsp",
+        "notes": "soaked in 2 tbsp warm milk"
+      },
+      {
+        "item": "Cardamom powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Pistachios & almonds",
+        "quantity": 3,
+        "unit": "tbsp",
+        "notes": "slivered"
+      },
+      {
+        "item": "Nutmeg",
+        "quantity": 1,
+        "unit": "pinch",
+        "notes": "optional"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Hang curd in a muslin cloth overnight or 6-8 hours to drain all whey. You should get thick, dry chakka (strained curd)."
+      },
+      {
+        "step": 2,
+        "instruction": "Transfer chakka to a bowl. Add powdered sugar and whisk until smooth and creamy."
+      },
+      {
+        "step": 3,
+        "instruction": "Add saffron-milk, cardamom, and nutmeg. Fold gently."
+      },
+      {
+        "step": 4,
+        "instruction": "Chill for at least 1 hour. Garnish with slivered nuts. Serve cold with hot puri."
+      }
+    ],
+    "secretTip": "The longer you hang the curd, the thicker and richer the shrikhand. Overnight hanging gives the best chakka.",
+    "tags": [
+      "Dessert",
+      "No Cook",
+      "Festive",
+      "Chilled",
+      "Yogurt"
+    ]
+  },
+  {
+    "id": "marathi-pitla-bhakri",
+    "title": "Pitla Bhakri",
+    "nativeTitle": "पिठलं भाकरी",
+    "cuisine": "Marathi",
+    "dietary": "Vegetarian",
+    "prepTime": 10,
+    "cookTime": 20,
+    "servings": 3,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800&auto=format&fit=crop&q=80",
+    "description": "Maharashtra's rustic village favourite — spiced besan (chickpea flour) curry paired with bajra (pearl millet) or jowar bhakri (thick flatbread), best eaten with raw onion and green chilli.",
+    "ingredients": [
+      {
+        "item": "Besan (chickpea flour)",
+        "quantity": 0.75,
+        "unit": "cup"
+      },
+      {
+        "item": "Bajra or jowar flour",
+        "quantity": 2,
+        "unit": "cups",
+        "notes": "for bhakri"
+      },
+      {
+        "item": "Onion",
+        "quantity": 1,
+        "unit": "large",
+        "notes": "finely chopped"
+      },
+      {
+        "item": "Green chillies",
+        "quantity": 3,
+        "unit": "pcs"
+      },
+      {
+        "item": "Garlic cloves",
+        "quantity": 4,
+        "unit": "pcs",
+        "notes": "minced"
+      },
+      {
+        "item": "Oil",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Mustard seeds, cumin, hing",
+        "quantity": 1,
+        "unit": "tsp each"
+      },
+      {
+        "item": "Turmeric, red chilli powder",
+        "quantity": 0.5,
+        "unit": "tsp each"
+      },
+      {
+        "item": "Fresh coriander",
+        "quantity": 3,
+        "unit": "tbsp"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Make bhakri: knead jowar/bajra flour with hot water into a stiff dough. Pat into thick rounds and cook directly on flame until charred and cooked."
+      },
+      {
+        "step": 2,
+        "instruction": "Pitla: Heat oil. Add mustard, cumin, hing. Add garlic, then onion. Fry until golden."
+      },
+      {
+        "step": 3,
+        "instruction": "Mix besan with 2 cups water into lump-free slurry. Add to pan with spices. Stir continuously on medium heat for 8-10 minutes until thick.",
+        "tip": "Keep stirring without pause — besan lumps instantly if left unattended."
+      },
+      {
+        "step": 4,
+        "instruction": "Garnish with coriander. Serve hot with bhakri, raw onion, fresh green chilli, and loni (white butter)."
+      }
+    ],
+    "secretTip": "Pitla should be loose and liquid enough to pour — if it's too thick, add hot water. It firms up quickly on the plate.",
+    "tags": [
+      "Village Food",
+      "Rustic",
+      "Besan",
+      "Bhakri",
+      "Simple"
+    ]
+  },
+  {
+    "id": "marathi-aamti",
+    "title": "Marathi Aamti (Dal)",
+    "nativeTitle": "आमटी",
+    "cuisine": "Marathi",
+    "dietary": "Vegetarian",
+    "prepTime": 10,
+    "cookTime": 25,
+    "servings": 4,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800&auto=format&fit=crop&q=80",
+    "description": "Maharashtra's signature dal — toor dal seasoned with goda masala (the unique Maharashtrian spice blend), kokum, and jaggery, with a coconut-peanut base.",
+    "ingredients": [
+      {
+        "item": "Toor dal",
+        "quantity": 1,
+        "unit": "cup",
+        "notes": "pressure cooked until mushy"
+      },
+      {
+        "item": "Goda masala",
+        "quantity": 1.5,
+        "unit": "tsp",
+        "notes": "Maharashtrian spice blend"
+      },
+      {
+        "item": "Kokum",
+        "quantity": 3,
+        "unit": "petals",
+        "notes": "or tamarind"
+      },
+      {
+        "item": "Jaggery",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Roasted peanuts",
+        "quantity": 2,
+        "unit": "tbsp",
+        "notes": "coarsely powdered"
+      },
+      {
+        "item": "Ghee",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Mustard seeds, cumin, hing",
+        "quantity": 1,
+        "unit": "tsp each"
+      },
+      {
+        "item": "Curry leaves, green chillies",
+        "quantity": 10,
+        "unit": "leaves & 2 pcs"
+      },
+      {
+        "item": "Dried red chillies",
+        "quantity": 2,
+        "unit": "pcs"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Whisk cooked toor dal with water into a smooth, pourable consistency. Add jaggery, kokum, peanut powder, and salt."
+      },
+      {
+        "step": 2,
+        "instruction": "Bring dal to simmer. Add goda masala and cook for 5 minutes."
+      },
+      {
+        "step": 3,
+        "instruction": "Heat ghee. Add mustard, cumin, hing, dried chillies, curry leaves, green chillies. Let crackle."
+      },
+      {
+        "step": 4,
+        "instruction": "Pour tadka into dal. Simmer together for 3 minutes. Serve with steamed rice."
+      }
+    ],
+    "secretTip": "Goda masala is the soul of Maharashtrian cooking — it contains sesame, dry coconut, and special spices. Never substitute with garam masala.",
+    "tags": [
+      "Dal",
+      "Maharashtra",
+      "Goda Masala",
+      "Everyday",
+      "Kokum"
+    ]
+  },
+  {
+    "id": "marathi-sabudana-vada",
+    "title": "Sabudana Vada",
+    "nativeTitle": "साबुदाणा वडा",
+    "cuisine": "Marathi",
+    "dietary": "Vegetarian",
+    "prepTime": 480,
+    "cookTime": 20,
+    "servings": 4,
+    "difficulty": "Medium",
+    "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d6?w=800&auto=format&fit=crop&q=80",
+    "description": "Crispy sabudana (tapioca pearl) and potato fritters cooked during Navratri fasting — golden outside, sticky inside, with roasted peanuts and a tangy raw mango chutney.",
+    "ingredients": [
+      {
+        "item": "Sabudana (tapioca pearls)",
+        "quantity": 1,
+        "unit": "cup",
+        "notes": "soaked overnight"
+      },
+      {
+        "item": "Boiled potatoes",
+        "quantity": 2,
+        "unit": "medium",
+        "notes": "mashed"
+      },
+      {
+        "item": "Roasted peanuts",
+        "quantity": 0.5,
+        "unit": "cup",
+        "notes": "coarsely powdered"
+      },
+      {
+        "item": "Green chillies",
+        "quantity": 2,
+        "unit": "pcs",
+        "notes": "finely chopped"
+      },
+      {
+        "item": "Cumin seeds",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Lemon juice",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Fresh coriander",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Oil",
+        "quantity": 400,
+        "unit": "ml",
+        "notes": "for deep frying"
+      },
+      {
+        "item": "Rock salt (sendha namak)",
+        "quantity": 1,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Drain soaked sabudana until completely dry. Mix with mashed potato, peanut powder, green chilli, cumin, lemon, coriander, and sendha namak."
+      },
+      {
+        "step": 2,
+        "instruction": "Shape into flat round vadas. If mixture is too sticky, add a little extra peanut powder."
+      },
+      {
+        "step": 3,
+        "instruction": "Deep fry in medium-hot oil (170°C) until golden and crispy on both sides.",
+        "tip": "Fry only 3-4 at a time — overcrowding reduces oil temperature and makes them absorb too much oil."
+      },
+      {
+        "step": 4,
+        "instruction": "Drain and serve hot with green chutney or raw mango-coriander chutney."
+      }
+    ],
+    "secretTip": "Sabudana must be completely dry before mixing — excess water makes vadas fall apart in the oil. Pat dry with a cloth after draining.",
+    "tags": [
+      "Fasting / Vrat",
+      "Navratri",
+      "Crispy",
+      "Snack",
+      "Sabudana"
+    ]
+  },
+  {
+    "id": "marathi-chakli",
+    "title": "Chakli",
+    "nativeTitle": "चकली",
+    "cuisine": "Marathi",
+    "dietary": "Vegetarian",
+    "prepTime": 20,
+    "cookTime": 25,
+    "servings": 8,
+    "difficulty": "Medium",
+    "image": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=800&auto=format&fit=crop&q=80",
+    "description": "Spiral-shaped crispy deep-fried snacks made from rice flour and spices — the most popular Diwali farshan in Maharashtra, with a satisfying crunch in every bite.",
+    "ingredients": [
+      {
+        "item": "Rice flour",
+        "quantity": 2,
+        "unit": "cups"
+      },
+      {
+        "item": "Urad dal flour",
+        "quantity": 0.25,
+        "unit": "cup"
+      },
+      {
+        "item": "Butter or ghee",
+        "quantity": 2,
+        "unit": "tbsp",
+        "notes": "melted"
+      },
+      {
+        "item": "Sesame seeds",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Cumin seeds",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Red chilli powder",
+        "quantity": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "Turmeric",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "item": "Warm water",
+        "quantity": 0.75,
+        "unit": "cup",
+        "notes": "approx"
+      },
+      {
+        "item": "Oil",
+        "quantity": 500,
+        "unit": "ml",
+        "notes": "for deep frying"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Mix rice flour, urad flour, spices, sesame, cumin, salt. Add melted butter/ghee and rub into the flour."
+      },
+      {
+        "step": 2,
+        "instruction": "Add warm water gradually and knead into a smooth, pliable dough that is not sticky."
+      },
+      {
+        "step": 3,
+        "instruction": "Fill chakli maker (mould) with dough. Press in circular spirals of 3-4 rounds onto a plate.",
+        "tip": "Practice the spiral motion on a plate first — evenness of the spiral ensures uniform frying."
+      },
+      {
+        "step": 4,
+        "instruction": "Deep fry in hot oil on medium heat until golden and crispy. Drain on paper. Cool completely before storing."
+      }
+    ],
+    "secretTip": "Adding a tablespoon of hot oil to the dough (a technique called mohan) makes the chakli crisp and prevents it from absorbing too much frying oil.",
+    "tags": [
+      "Diwali",
+      "Farshan",
+      "Crispy",
+      "Store-able",
+      "Snack"
+    ]
+  },
+  {
+    "id": "marathi-batata-vada",
+    "title": "Batata Vada",
+    "nativeTitle": "बटाटा वडा",
+    "cuisine": "Marathi",
+    "dietary": "Vegetarian",
+    "prepTime": 20,
+    "cookTime": 20,
+    "servings": 4,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=800&auto=format&fit=crop&q=80",
+    "description": "Mumbai's soul food — spiced mashed potato balls in a crispy besan batter, served in a pav with dry garlic chutney and green chutney as the classic Vada Pav.",
+    "ingredients": [
+      {
+        "item": "Boiled potatoes",
+        "quantity": 4,
+        "unit": "large",
+        "notes": "mashed"
+      },
+      {
+        "item": "Besan (chickpea flour)",
+        "quantity": 1.5,
+        "unit": "cups",
+        "notes": "for batter"
+      },
+      {
+        "item": "Mustard seeds",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Curry leaves",
+        "quantity": 10,
+        "unit": "leaves"
+      },
+      {
+        "item": "Green chillies-ginger paste",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Turmeric",
+        "quantity": 0.5,
+        "unit": "tsp",
+        "notes": "for both potato & batter"
+      },
+      {
+        "item": "Lemon juice",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Oil",
+        "quantity": 400,
+        "unit": "ml",
+        "notes": "for deep frying"
+      },
+      {
+        "item": "Red chilli powder",
+        "quantity": 1,
+        "unit": "tsp",
+        "notes": "for batter"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Heat 1 tbsp oil. Add mustard seeds, curry leaves, green chilli-ginger paste. Add mashed potatoes, turmeric, lemon juice, salt. Mix. Cool and shape into balls."
+      },
+      {
+        "step": 2,
+        "instruction": "Make besan batter: whisk besan with turmeric, red chilli, salt, and enough water to coat a spoon thickly."
+      },
+      {
+        "step": 3,
+        "instruction": "Dip potato balls in besan batter. Deep fry in hot oil until golden and crispy.",
+        "tip": "Make sure batter is thick enough to coat — a thin batter will slide off."
+      },
+      {
+        "step": 4,
+        "instruction": "Serve in pav with dry red garlic chutney and green chutney for classic Vada Pav."
+      }
+    ],
+    "secretTip": "A small piece of broken chakli or sev added to the dry garlic chutney gives the authentic Mumbai Vada Pav chutney texture.",
+    "tags": [
+      "Street Food",
+      "Mumbai",
+      "Vada Pav",
+      "Snack",
+      "Potato"
+    ]
+  },
+  {
+    "id": "marathi-kothimbir-vadi",
+    "title": "Kothimbir Vadi",
+    "nativeTitle": "कोथिंबीर वडी",
+    "cuisine": "Marathi",
+    "dietary": "Vegetarian",
+    "prepTime": 15,
+    "cookTime": 25,
+    "servings": 4,
+    "difficulty": "Medium",
+    "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d6?w=800&auto=format&fit=crop&q=80",
+    "description": "Steamed then fried coriander-besan cakes flavoured with sesame and green chilli — a popular Maharashtrian snack with a lovely texture contrast between the crispy outside and soft herby inside.",
+    "ingredients": [
+      {
+        "item": "Fresh coriander (kothimbir)",
+        "quantity": 2,
+        "unit": "cups",
+        "notes": "finely chopped"
+      },
+      {
+        "item": "Besan (chickpea flour)",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Green chillies",
+        "quantity": 2,
+        "unit": "pcs",
+        "notes": "finely chopped"
+      },
+      {
+        "item": "Sesame seeds",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Garlic paste",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Red chilli powder",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "Cumin powder",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "Oil",
+        "quantity": 3,
+        "unit": "tbsp",
+        "notes": "for shallow frying"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Mix coriander, besan, green chilli, garlic, sesame, spices, salt, and enough water to make a thick batter."
+      },
+      {
+        "step": 2,
+        "instruction": "Pour into a greased thali. Steam for 15-18 minutes until set. Cool completely."
+      },
+      {
+        "step": 3,
+        "instruction": "Cut into square or diamond pieces.",
+        "tip": "Steaming and cutting while warm results in neater pieces. If the vadi crumbles, it needs more steaming."
+      },
+      {
+        "step": 4,
+        "instruction": "Shallow fry in oil until crispy and golden on both sides. Serve with green chutney."
+      }
+    ],
+    "secretTip": "The vadi must cool completely before cutting and frying — cutting hot vadi results in crumbling pieces.",
+    "tags": [
+      "Snack",
+      "Coriander",
+      "Maharashtra",
+      "Steamed Then Fried"
+    ]
+  },
+  {
+    "id": "marathi-narali-bhat",
+    "title": "Narali Bhat",
+    "nativeTitle": "नारळी भात",
+    "cuisine": "Marathi",
+    "dietary": "Vegetarian",
+    "prepTime": 10,
+    "cookTime": 30,
+    "servings": 4,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800&auto=format&fit=crop&q=80",
+    "description": "Sweet coconut rice made on Narali Purnima (Coconut Full Moon Day) — fragrant basmati cooked with jaggery, fresh coconut, and cardamom. A beloved Maharashtrian festival offering.",
+    "ingredients": [
+      {
+        "item": "Basmati rice",
+        "quantity": 1.5,
+        "unit": "cups",
+        "notes": "washed & soaked 30 min"
+      },
+      {
+        "item": "Fresh grated coconut",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Jaggery",
+        "quantity": 0.75,
+        "unit": "cup",
+        "notes": "grated"
+      },
+      {
+        "item": "Ghee",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Cardamom powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Cloves",
+        "quantity": 3,
+        "unit": "pcs"
+      },
+      {
+        "item": "Cashews & raisins",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Saffron",
+        "quantity": 0.25,
+        "unit": "tsp",
+        "notes": "soaked in milk"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Cook rice until 90% done (each grain separate). Fluff and spread on a plate to cool."
+      },
+      {
+        "step": 2,
+        "instruction": "Melt jaggery in 2 tbsp water. Add grated coconut and cook until mixture thickens. Add cardamom."
+      },
+      {
+        "step": 3,
+        "instruction": "Heat ghee. Fry cloves, then cashews and raisins until golden. Add coconut-jaggery mixture."
+      },
+      {
+        "step": 4,
+        "instruction": "Fold in cooked rice gently. Add saffron milk. Mix on low heat for 2-3 minutes. Serve as naivedyam or festival dessert."
+      }
+    ],
+    "secretTip": "Rice should be slightly undercooked before mixing — it will finish cooking in the coconut-jaggery mixture without turning mushy.",
+    "tags": [
+      "Festival",
+      "Narali Purnima",
+      "Sweet Rice",
+      "Coconut",
+      "Festive"
+    ]
+  },
+  {
+    "id": "marathi-kombdi-vade",
+    "title": "Malvani Kombdi Vade (Veg)",
+    "nativeTitle": "मालवणी कोंबडी वडे (Veg)",
+    "cuisine": "Marathi",
+    "dietary": "Vegetarian",
+    "prepTime": 20,
+    "cookTime": 35,
+    "servings": 4,
+    "difficulty": "Medium",
+    "image": "https://images.unsplash.com/photo-1626200419199-391ae4be7a41?w=800&auto=format&fit=crop&q=80",
+    "description": "Veg version of the coastal Malvani classic — a fiery coconut-based curry paired with crispy deep-fried vade (puffed bread) made from nachni (finger millet) or wheat.",
+    "ingredients": [
+      {
+        "item": "Chickpeas or potato-spinach mix",
+        "quantity": 1.5,
+        "unit": "cups",
+        "notes": "as protein substitute"
+      },
+      {
+        "item": "Fresh grated coconut",
+        "quantity": 0.75,
+        "unit": "cup"
+      },
+      {
+        "item": "Malvani masala",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Onion",
+        "quantity": 2,
+        "unit": "medium",
+        "notes": "1 for curry, 1 fried for base"
+      },
+      {
+        "item": "Kokum",
+        "quantity": 3,
+        "unit": "petals"
+      },
+      {
+        "item": "Oil",
+        "quantity": 4,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Wheat or nachni (ragi) flour",
+        "quantity": 2,
+        "unit": "cups",
+        "notes": "for vade"
+      },
+      {
+        "item": "Garlic-ginger paste",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Kashmiri red chilli powder",
+        "quantity": 1.5,
+        "unit": "tsp"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Roast dry coconut until brown. Fry one onion until dark golden. Blend both with water into a smooth paste."
+      },
+      {
+        "step": 2,
+        "instruction": "Fry garlic-ginger paste, then second onion. Add coconut-onion paste and cook until oil separates. Add Malvani masala and chilli powder."
+      },
+      {
+        "step": 3,
+        "instruction": "Add chickpeas/vegetables, kokum, salt, and water. Simmer 15 minutes into a thick, spicy gravy."
+      },
+      {
+        "step": 4,
+        "instruction": "For vade: mix flour with salt and water into stiff dough. Roll small circles, prick with fork, deep fry until golden and puffed. Serve curry with hot vade."
+      }
+    ],
+    "secretTip": "Malvani masala is specific — it has coconut and spices unique to the Konkan coast. Using it is what makes this curry authentic.",
+    "tags": [
+      "Konkan",
+      "Malvani",
+      "Spicy",
+      "Coconut Curry",
+      "Festive"
+    ]
+  },
+  {
+    "id": "marathi-gavhachi-kheer",
+    "title": "Gavhachi Kheer (Wheat Kheer)",
+    "nativeTitle": "गव्हाची खीर",
+    "cuisine": "Marathi",
+    "dietary": "Vegetarian",
+    "prepTime": 480,
+    "cookTime": 50,
+    "servings": 4,
+    "difficulty": "Medium",
+    "image": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=800&auto=format&fit=crop&q=80",
+    "description": "A traditional Maharashtrian dessert — whole wheat kernels slow-cooked in milk with jaggery, cardamom and ghee. Made during Makar Sankranti and other auspicious occasions.",
+    "ingredients": [
+      {
+        "item": "Whole wheat kernels (gahu)",
+        "quantity": 0.5,
+        "unit": "cup",
+        "notes": "soaked overnight"
+      },
+      {
+        "item": "Full-fat milk",
+        "quantity": 1,
+        "unit": "litre"
+      },
+      {
+        "item": "Jaggery",
+        "quantity": 0.5,
+        "unit": "cup",
+        "notes": "grated"
+      },
+      {
+        "item": "Ghee",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Cardamom powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Cashews & raisins",
+        "quantity": 3,
+        "unit": "tbsp"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Pressure cook soaked wheat kernels with water for 10-12 whistles until completely soft and plump. Drain."
+      },
+      {
+        "step": 2,
+        "instruction": "Boil milk in a heavy pan. Add cooked wheat and simmer for 20-25 minutes, stirring often."
+      },
+      {
+        "step": 3,
+        "instruction": "Remove from heat. Add jaggery and cardamom. Stir until jaggery dissolves completely."
+      },
+      {
+        "step": 4,
+        "instruction": "Fry cashews and raisins in ghee. Add to kheer. Serve warm."
+      }
+    ],
+    "secretTip": "Always add jaggery after removing from heat — boiling jaggery in milk causes it to curdle. Stir quickly once added to dissolve evenly.",
+    "tags": [
+      "Makar Sankranti",
+      "Festival",
+      "Wheat",
+      "Traditional",
+      "Dessert"
+    ]
+  },
+  {
+    "id": "marathi-zunka",
+    "title": "Zunka",
+    "nativeTitle": "झुणका",
+    "cuisine": "Marathi",
+    "dietary": "Vegetarian",
+    "prepTime": 10,
+    "cookTime": 15,
+    "servings": 3,
+    "difficulty": "Easy",
+    "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800&auto=format&fit=crop&q=80",
+    "description": "Maharashtra's country-style dry besan dish — coarser, spicier, and more robust than pitla. Cooked with onion and garlic in a little oil, eaten with bhakri as a farm worker's staple.",
+    "ingredients": [
+      {
+        "item": "Besan (chickpea flour)",
+        "quantity": 1,
+        "unit": "cup",
+        "notes": "coarsely ground"
+      },
+      {
+        "item": "Onion",
+        "quantity": 2,
+        "unit": "medium",
+        "notes": "finely chopped"
+      },
+      {
+        "item": "Garlic cloves",
+        "quantity": 5,
+        "unit": "pcs",
+        "notes": "chopped"
+      },
+      {
+        "item": "Green chillies",
+        "quantity": 3,
+        "unit": "pcs"
+      },
+      {
+        "item": "Oil",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Mustard seeds, cumin, hing",
+        "quantity": 1,
+        "unit": "tsp each"
+      },
+      {
+        "item": "Curry leaves",
+        "quantity": 10,
+        "unit": "leaves"
+      },
+      {
+        "item": "Red chilli powder, turmeric",
+        "quantity": 1,
+        "unit": "tsp & 0.5 tsp"
+      },
+      {
+        "item": "Fresh coriander",
+        "quantity": 3,
+        "unit": "tbsp"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Heat oil. Add mustard, cumin, hing. Add garlic, then onion. Cook until golden brown on medium heat."
+      },
+      {
+        "step": 2,
+        "instruction": "Add curry leaves, green chilli, red chilli powder, turmeric. Mix."
+      },
+      {
+        "step": 3,
+        "instruction": "Add besan directly (dry). Stir continuously on low heat for 3-4 minutes until besan is roasted and coated with masala.",
+        "tip": "Unlike pitla which uses liquid batter, zunka uses dry besan — the texture must be granular and crumbly, not smooth."
+      },
+      {
+        "step": 4,
+        "instruction": "Sprinkle 2-3 tbsp water while mixing and cover for 2 minutes. Garnish with coriander. Serve with bajra bhakri."
+      }
+    ],
+    "secretTip": "Zunka should be drier than pitla and have visible besan granules — it's the texture that makes it authentic village food.",
+    "tags": [
+      "Village Food",
+      "Rustic",
+      "Besan",
+      "Simple",
+      "Bhakri"
+    ]
+  },
+  {
+    "id": "marathi-patodi-rassa",
+    "title": "Patodi Rassa",
+    "nativeTitle": "पातोडी रस्सा",
+    "cuisine": "Marathi",
+    "dietary": "Vegetarian",
+    "prepTime": 20,
+    "cookTime": 30,
+    "servings": 4,
+    "difficulty": "Medium",
+    "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800&auto=format&fit=crop&q=80",
+    "description": "Steamed and fried besan patodi (dumplings) cooked in a fiery peanut-coconut Maharashtrian rassa (gravy) — a unique, deeply satisfying curry from Vidarbha region.",
+    "ingredients": [
+      {
+        "item": "Besan (chickpea flour)",
+        "quantity": 1,
+        "unit": "cup",
+        "notes": "for patodi"
+      },
+      {
+        "item": "Roasted peanuts",
+        "quantity": 0.5,
+        "unit": "cup",
+        "notes": "coarsely ground"
+      },
+      {
+        "item": "Dry coconut",
+        "quantity": 3,
+        "unit": "tbsp",
+        "notes": "roasted"
+      },
+      {
+        "item": "Kanda lasun masala",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Onions",
+        "quantity": 2,
+        "unit": "medium"
+      },
+      {
+        "item": "Tomatoes",
+        "quantity": 2,
+        "unit": "medium"
+      },
+      {
+        "item": "Kokum or tamarind",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Jaggery",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Oil",
+        "quantity": 4,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Garlic-ginger paste",
+        "quantity": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "instruction": "Make patodi: mix besan with spices, salt, and water into thick batter. Steam in greased rolls for 15 min. Cool, slice, shallow-fry until golden."
+      },
+      {
+        "step": 2,
+        "instruction": "Roast dry coconut and peanuts. Blend with fried onion and tomato into a smooth paste."
+      },
+      {
+        "step": 3,
+        "instruction": "Heat oil, fry garlic-ginger paste. Add blended paste. Cook until oil separates. Add kanda lasun masala, kokum, jaggery, and salt."
+      },
+      {
+        "step": 4,
+        "instruction": "Add water to desired gravy consistency. Bring to boil. Gently add fried patodis and simmer 5 minutes. Garnish and serve with rice or bhakri."
+      }
+    ],
+    "secretTip": "Add the fried patodis to the gravy just before serving — they absorb liquid fast and can become too soft if simmered too long.",
+    "tags": [
+      "Vidarbha",
+      "Besan Dumplings",
+      "Gravy",
+      "Maharashtra",
+      "Unique"
+    ]
+  }
+]

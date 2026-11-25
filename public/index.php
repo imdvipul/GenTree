@@ -19,6 +19,15 @@ set_exception_handler(function (\Throwable $e) {
 });
 
 header("Content-Type: application/json");
+header("Access-Control-Allow-Origin: *");
+header("Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS");
+header("Access-Control-Allow-Headers: Content-Type, Authorization, X-Requested-With, Accept");
+
+if ($_SERVER['REQUEST_METHOD'] === 'OPTIONS') {
+    http_response_code(200);
+    exit;
+}
+
 date_default_timezone_set('Asia/Kolkata');
 
 // Get requested path
@@ -126,6 +135,12 @@ $routes = [
     'POST documents/delete'    => '../Controllers/documents/delete.php',
     'POST documents/reminder'  => '../Controllers/documents/reminders.php',
     'POST documents/mark-paid' => '../Controllers/documents/mark-paid.php',
+
+    // INDIAN RASOI (RECIPES)
+    'GET rasoi/list'      => '../Controllers/rasoi/list.php',
+    'GET rasoi/detail'    => '../Controllers/rasoi/detail.php',
+    'POST rasoi/create'   => '../Controllers/rasoi/create.php',
+    'POST rasoi/favorite' => '../Controllers/rasoi/favorite.php',
 ];
 
 // Create route key

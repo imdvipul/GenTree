@@ -185,3 +185,118 @@ function ensureSmartDocumentsSchema(PDO $pdo, bool $force = false): array {
         ];
     }
 }
+
+/**
+ * Ensures Indian Rasoi (recipes & favorites) tables exist and seeds curated recipes.
+ */
+function ensureRasoiSchema(PDO $pdo, bool $force = false): array {
+    $flagFile = sys_get_temp_dir() . '/.rasoi_migrated_v1';
+    if (!$force && file_exists($flagFile)) {
+        return ['status' => true, 'cached' => true];
+    }
+
+    $results = [];
+
+    try {
+        $pdo->exec("
+            CREATE TABLE IF NOT EXISTS `rasoi_recipes` (
+              `id` INT UNSIGNED NOT NULL AUTO_INCREMENT,
+              `slug` VARCHAR(120) NOT NULL,
+              `title` VARCHAR(150) NOT NULL,
+              `native_title` VARCHAR(150) NULL,
+              `cuisine` VARCHAR(60) NOT NULL,
+              `dietary` VARCHAR(60) NOT NULL DEFAULT 'Vegetarian',
+              `prep_time` INT NOT NULL DEFAULT 15,
+              `cook_time` INT NOT NULL DEFAULT 20,
+              `servings` INT NOT NULL DEFAULT 4,
+              `difficulty` VARCHAR(30) NOT NULL DEFAULT 'Easy',
+              `image` VARCHAR(500) NULL,
+              `description` TEXT NULL,
+              `ingredients` LONGTEXT NOT NULL,
+              `instructions` LONGTEXT NOT NULL,
+              `secret_tip` TEXT NULL,
+              `tags` TEXT NULL,
+              `user_id` INT UNSIGNED NULL DEFAULT NULL,
+              `is_curated` TINYINT(1) NOT NULL DEFAULT 1,
+              `is_delete` TINYINT(1) NOT NULL DEFAULT 0,
+              `created_at` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+              `updated_at` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+              PRIMARY KEY (`id`),
+              UNIQUE KEY `uniq_rasoi_slug` (`slug`),
+              KEY `idx_rasoi_cuisine` (`cuisine`),
+              KEY `idx_rasoi_dietary` (`dietary`)
+            ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+        ");
+        $results['rasoi_recipes'] = 'ready';
+
+        $pdo->exec("
+            CREATE TABLE IF NOT EXISTS `rasoi_favorites` (
+              `id` INT UNSIGNED NOT NULL AUTO_INCREMENT,
+              `user_id` INT UNSIGNED NOT NULL,
+              `recipe_id` INT UNSIGNED NOT NULL,
+              `created_at` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+              PRIMARY KEY (`id`),
+              UNIQUE KEY `unique_user_recipe` (`user_id`, `recipe_id`),
+              KEY `idx_rasoi_fav_user` (`user_id`)
+            ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+        ");
+        $results['rasoi_favorites'] = 'ready';
+
+        // Seed curated recipes if needed
+        $seedFile = __DIR__ . '/rasoi_seed.json';
+        if (file_exists($seedFile)) {
+            $seedData = json_decode(file_get_contents($seedFile), true);
+            if (is_array($seedData) && !empty($seedData)) {
+                $existingSlugs = $pdo->query("SELECT `slug` FROM `rasoi_recipes`")->fetchAll(PDO::FETCH_COLUMN);
+                $existingMap = array_flip($existingSlugs);
+                $stmt = $pdo->prepare("
+                    INSERT IGNORE INTO `rasoi_recipes`
+                    (`slug`, `title`, `native_title`, `cuisine`, `dietary`, `prep_time`, `cook_time`, `servings`, `difficulty`, `image`, `description`, `ingredients`, `instructions`, `secret_tip`, `tags`, `is_curated`)
+                    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 1)
+                ");
+                $inserted = 0;
+                foreach ($seedData as $r) {
+                    $slug = $r['id'] ?? '';
+                    if ($slug === '' || isset($existingMap[$slug])) {
+                        continue;
+                    }
+                    $stmt->execute([
+                        $slug,
+                        $r['title'] ?? '',
+                        $r['nativeTitle'] ?? null,
+                        $r['cuisine'] ?? 'Gujarati',
+                        $r['dietary'] ?? 'Vegetarian',
+                        (int)($r['prepTime'] ?? 15),
+                        (int)($r['cookTime'] ?? 20),
+                        (int)($r['servings'] ?? 4),
+                        $r['difficulty'] ?? 'Easy',
+                        $r['image'] ?? null,
+                        $r['description'] ?? null,
+                        json_encode($r['ingredients'] ?? [], JSON_UNESCAPED_UNICODE),
+                        json_encode($r['instructions'] ?? [], JSON_UNESCAPED_UNICODE),
+                        $r['secretTip'] ?? null,
+                        json_encode($r['tags'] ?? [], JSON_UNESCAPED_UNICODE),
+                    ]);
+                    if ($stmt->rowCount() > 0) {
+                        $inserted++;
+                    }
+                }
+                $results['seeded_new'] = $inserted;
+            }
+        }
+
+        @file_put_contents($flagFile, (string)time());
+
+        return [
+            'status' => true,
+            'message' => 'Rasoi schema verified/seeded',
+            'details' => $results
+        ];
+    } catch (Throwable $e) {
+        error_log("[ensureRasoiSchema Error] " . $e->getMessage());
+        return [
+            'status' => false,
+            'error' => $e->getMessage()
+        ];
+    }
+}
