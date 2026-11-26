@@ -129,15 +129,60 @@ function getRelationLabel($pdo, $familyId, $viewerId, $memberId) {
         return getSiblingLabel($pdo, $familyId, $memberId);
     }
 
-    // Level 4: Uncles/Aunts & Cousins (Parental side)
+    // Level 4: Nephews / Nieces (Brother's or Sister's children)
+    $nephewRel = getNephewNieceRelation($pdo, $familyId, $viewerId, $memberId);
+    if ($nephewRel) return $nephewRel;
+
+    // Level 5: Uncles/Aunts & Cousins (Paternal and Maternal sides)
     $extendedRel = getExtendedRelation($pdo, $familyId, $viewerId, $memberId);
     if ($extendedRel) return $extendedRel;
 
-    // Level 5: In-laws
+    // Level 6: In-laws
     $inLawRel = getInLawRelation($pdo, $familyId, $viewerId, $memberId);
     if ($inLawRel) return $inLawRel;
 
+    // Level 7: Cousins' children
+    $cousinChildRel = getCousinChildRelation($pdo, $familyId, $viewerId, $memberId);
+    if ($cousinChildRel) return $cousinChildRel;
+
     return "Extended Family";
+}
+
+/* ================= NEPHEW / NIECE RELATIONS ================= */
+function getNephewNieceRelation($pdo, $familyId, $viewerId, $memberId) {
+    $viewerSiblings = getSiblingsOfPerson($pdo, $familyId, $viewerId);
+    foreach ($viewerSiblings as $siblingId) {
+        $siblingGender = getGender($pdo, $siblingId);
+        $siblingChildren = getChildren($pdo, $familyId, $siblingId);
+        if (in_array((int)$memberId, $siblingChildren)) {
+            $gender = getGender($pdo, $memberId);
+            if ($siblingGender === 'male') {
+                return $gender === 'female' ? '👧 Niece (Bhatiji)' : '👦 Nephew (Bhatijo)';
+            } else {
+                return $gender === 'female' ? '👧 Niece (Bhanji)' : '👦 Nephew (Bhanjo)';
+            }
+        }
+    }
+    return null;
+}
+
+/* ================= COUSIN'S CHILDREN ================= */
+function getCousinChildRelation($pdo, $familyId, $viewerId, $memberId) {
+    $viewerParents = getParents($pdo, $familyId, $viewerId);
+    foreach ($viewerParents as $parentId) {
+        $parentSiblings = getSiblingsOfPerson($pdo, $familyId, $parentId);
+        foreach ($parentSiblings as $uncleAuntId) {
+            $cousins = getChildren($pdo, $familyId, $uncleAuntId);
+            foreach ($cousins as $cousinId) {
+                $cousinChildren = getChildren($pdo, $familyId, $cousinId);
+                if (in_array((int)$memberId, $cousinChildren)) {
+                    $gender = getGender($pdo, $memberId);
+                    return $gender === 'female' ? "👧 Niece (Cousin's Daughter)" : "👦 Nephew (Cousin's Son)";
+                }
+            }
+        }
+    }
+    return null;
 }
 
 /* ================= DIRECT RELATIONS ================= */
@@ -233,23 +278,33 @@ function getExtendedRelation($pdo, $familyId, $viewerId, $memberId) {
     $viewerParents = getParents($pdo, $familyId, $viewerId);
     
     foreach ($viewerParents as $parentId) {
+        $parentGender = getGender($pdo, $parentId);
+        $isFather = ($parentGender === 'male');
+
         // Uncle/Aunt: Parent's siblings
         $parentSiblings = getSiblingsOfPerson($pdo, $familyId, $parentId);
         
         foreach ($parentSiblings as $siblingId) {  // Loop each sibling
             if ((int)$siblingId === (int)$memberId) {
                 $gender = getGender($pdo, $memberId);
-                error_log("FOUND AUNT/UNCLE: $memberId gender=$gender");
-                return $gender === 'female' ? '👩 Aunt' : '👨 Uncle';
+                if ($isFather) {
+                    return $gender === 'female' ? '👩 Paternal Aunt (Foi)' : '👨 Paternal Uncle (Kaka)';
+                } else {
+                    return $gender === 'female' ? '👩 Maternal Aunt (Masi)' : '👨 Maternal Uncle (Mama)';
+                }
             }
         }
 
-        // Uncle/Aunt-in-law
+        // Uncle/Aunt-in-law (Spouses of parent's siblings)
         foreach ($parentSiblings as $uncleAuntId) {
             $uncleAuntSpouse = getSpouse($pdo, $familyId, $uncleAuntId);
             if ((int)$uncleAuntSpouse === (int)$memberId) {
                 $gender = getGender($pdo, $memberId);
-                return $gender === 'female' ? '👩‍❤️‍👨 Aunt-in-law' : '👨‍❤️‍👩 Uncle-in-law';
+                if ($isFather) {
+                    return $gender === 'female' ? "👩 Kaki (Uncle's Wife)" : "👨 Fua (Aunt's Husband)";
+                } else {
+                    return $gender === 'female' ? "👩 Mami (Uncle's Wife)" : "👨 Masa (Aunt's Husband)";
+                }
             }
         }
         
@@ -257,7 +312,8 @@ function getExtendedRelation($pdo, $familyId, $viewerId, $memberId) {
         foreach ($parentSiblings as $siblingId) {
             $cousins = getChildren($pdo, $familyId, $siblingId);
             if (in_array((int)$memberId, $cousins)) {
-                return "👫 Cousin";
+                $gender = getGender($pdo, $memberId);
+                return $gender === 'female' ? '👭 Cousin Sister' : '👬 Cousin Brother';
             }
         }
     }
@@ -269,6 +325,16 @@ function getExtendedRelation($pdo, $familyId, $viewerId, $memberId) {
 
 /* ================= IN-LAW RELATIONS ================= */
 function getInLawRelation($pdo, $familyId, $viewerId, $memberId) {
+    // 0. Viewer's children's spouses (Daughter-in-law / Son-in-law)
+    $viewerChildren = getChildren($pdo, $familyId, $viewerId);
+    foreach ($viewerChildren as $childId) {
+        $childSpouse = getSpouse($pdo, $familyId, $childId);
+        if ((int)$childSpouse === (int)$memberId) {
+            $gender = getGender($pdo, $memberId);
+            return $gender === 'female' ? '👰 Daughter-in-law (Bahu)' : '🤵 Son-in-law (Jamai)';
+        }
+    }
+
     // 1. Viewer's spouse's parents/siblings
     $viewerSpouse = getSpouse($pdo, $familyId, $viewerId);
     if ($viewerSpouse) {
