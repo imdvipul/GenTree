@@ -1,12 +1,10 @@
 name: Deploy family_api to AWS (ECR + App Runner)
 
 on:
+  push:
+    branches:
+      - main
   workflow_dispatch:
-  # Uncomment below after adding GitHub Repository Secrets:
-  #   AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, APPRUNNER_SERVICE_ARN (optional)
-  # push:
-  #   branches:
-  #     - main
 
 env:
   AWS_REGION: ap-south-1
@@ -46,7 +44,12 @@ jobs:
           docker push "$ECR_REGISTRY/$ECR_REPOSITORY:latest"
           echo "image=$ECR_REGISTRY/$ECR_REPOSITORY:$IMAGE_TAG" >> "$GITHUB_OUTPUT"
 
-      - name: Trigger AWS App Runner deployment (if APPRUNNER_SERVICE_ARN is set)
-        if: ${{ secrets.APPRUNNER_SERVICE_ARN != '' }}
+      - name: Trigger AWS App Runner deployment (if configured)
+        env:
+          APPRUNNER_SERVICE_ARN: ${{ secrets.APPRUNNER_SERVICE_ARN }}
         run: |
-          aws apprunner start-deployment --service-arn "${{ secrets.APPRUNNER_SERVICE_ARN }}"
+          if [ -n "$APPRUNNER_SERVICE_ARN" ]; then
+            aws apprunner start-deployment --service-arn "$APPRUNNER_SERVICE_ARN"
+          else
+            echo "Skipping App Runner deploy (APPRUNNER_SERVICE_ARN secret not set yet)."
+          fi
