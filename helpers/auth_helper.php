@@ -22,11 +22,11 @@ function getAuthUser()
     elseif (isset($_SERVER['REDIRECT_HTTP_AUTHORIZATION'])) {
         $authHeader = $_SERVER['REDIRECT_HTTP_AUTHORIZATION'];
     }
-    // 3️⃣ getallheaders fallback
+    // 3️⃣ getallheaders fallback (case-insensitive for proxies/HTTP2)
     elseif (function_exists('getallheaders')) {
-        $headers = getallheaders();
-        if (isset($headers['Authorization'])) {
-            $authHeader = $headers['Authorization'];
+        $headers = array_change_key_case(getallheaders(), CASE_LOWER);
+        if (isset($headers['authorization'])) {
+            $authHeader = $headers['authorization'];
         }
     }
 

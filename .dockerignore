@@ -1,0 +1,11 @@
+.git
+.gitignore
+.DS_Store
+.env
+.vscode
+vendor/
+uploads/
+public/uploads/
+config/firebase-admin.json
+config/firebase_service_account.json
+README.md

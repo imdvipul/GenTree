@@ -7,7 +7,7 @@ RUN apt-get update && apt-get install -y \
     libzip-dev \
     ca-certificates \
     && docker-php-ext-install pdo pdo_mysql zip \
-    && a2enmod rewrite \
+    && a2enmod rewrite setenvif headers \
     && rm -rf /var/lib/apt/lists/*
 
 # Point Apache DocumentRoot to /public folder
@@ -20,7 +20,8 @@ RUN echo '<Directory /var/www/html/public>\n\
     Options Indexes FollowSymLinks\n\
     AllowOverride All\n\
     Require all granted\n\
-</Directory>' > /etc/apache2/conf-available/override.conf \
+</Directory>\n\
+SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1' > /etc/apache2/conf-available/override.conf \
     && a2enconf override
 
 # Install Composer
@@ -34,7 +35,10 @@ COPY . /var/www/html
 RUN composer install --no-dev --optimize-autoloader --no-interaction
 
 # Set permissions for uploads
-RUN mkdir -p /var/www/html/public/uploads && chown -R www-data:www-data /var/www/html
+RUN mkdir -p /var/www/html/public/uploads/documents \
+    /var/www/html/public/uploads/events \
+    /var/www/html/public/uploads/family/members \
+    && chown -R www-data:www-data /var/www/html
 
 EXPOSE 80
 

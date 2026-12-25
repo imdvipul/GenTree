@@ -1,5 +1,9 @@
 RewriteEngine On
 
+# Preserve Authorization header across Apache / reverse proxies (AWS ALB, App Runner, etc.)
+RewriteCond %{HTTP:Authorization} .
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
 # If file or directory exists, serve it
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
