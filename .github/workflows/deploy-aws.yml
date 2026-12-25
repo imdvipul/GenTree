@@ -1,4 +1,4 @@
-name: Deploy family_api to AWS (ECR + App Runner)
+name: Deploy family_api to AWS (ECR + EC2)
 
 on:
   push:
@@ -11,7 +11,7 @@ env:
   ECR_REPOSITORY: gentree-family-api
 
 jobs:
-  build-and-push-ecr:
+  build-and-deploy:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -44,12 +44,16 @@ jobs:
           docker push "$ECR_REGISTRY/$ECR_REPOSITORY:latest"
           echo "image=$ECR_REGISTRY/$ECR_REPOSITORY:$IMAGE_TAG" >> "$GITHUB_OUTPUT"
 
-      - name: Trigger AWS App Runner deployment (if configured)
+      - name: Redeploy container on AWS EC2 (if configured)
         env:
-          APPRUNNER_SERVICE_ARN: ${{ secrets.APPRUNNER_SERVICE_ARN }}
+          EC2_HOST: ${{ secrets.EC2_HOST }}
+          EC2_SSH_KEY: ${{ secrets.EC2_SSH_KEY }}
         run: |
-          if [ -n "$APPRUNNER_SERVICE_ARN" ]; then
-            aws apprunner start-deployment --service-arn "$APPRUNNER_SERVICE_ARN"
+          if [ -n "$EC2_HOST" ] && [ -n "$EC2_SSH_KEY" ]; then
+            mkdir -p ~/.ssh
+            printf '%s\n' "$EC2_SSH_KEY" > ~/.ssh/deploy_key
+            chmod 600 ~/.ssh/deploy_key
+            ssh -i ~/.ssh/deploy_key -o StrictHostKeyChecking=no "ec2-user@$EC2_HOST" "sudo /opt/gentree/redeploy.sh"
           else
-            echo "Skipping App Runner deploy (APPRUNNER_SERVICE_ARN secret not set yet)."
+            echo "Skipping EC2 SSH redeploy (EC2_HOST / EC2_SSH_KEY secrets not set yet)."
           fi
