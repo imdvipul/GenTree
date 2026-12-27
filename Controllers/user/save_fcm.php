@@ -7,11 +7,14 @@ $user = getAuthUser();
 $userId = $user['id'];
 
 $data = json_decode(file_get_contents("php://input"), true);
-$token = $data['fcm_token'] ?? null;
+if (!is_array($data) || !array_key_exists('fcm_token', $data)) {
+    response(false, "fcm_token field required");
+}
 
-if (!$token) response(false, "Token required");
+$rawToken = trim((string)($data['fcm_token'] ?? ''));
+$token = $rawToken !== '' ? $rawToken : null;
 
-$stmt = $pdo->prepare("UPDATE users SET fcm_token=? WHERE id=?");
+$stmt = $pdo->prepare("UPDATE users SET fcm_token = ? WHERE id = ?");
 $stmt->execute([$token, $userId]);
 
-response(true, "Token saved");
+response(true, $token ? "Token saved" : "Token cleared");

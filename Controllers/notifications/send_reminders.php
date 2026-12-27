@@ -233,6 +233,44 @@ try {
         }
     }
 
+    // ────────────────────────────────────────────────────────────────────────────
+    // 5️⃣ UNPAID BILLS DUE SOON (Due within 3 days)
+    // ────────────────────────────────────────────────────────────────────────────
+    $dueBillsSql = "
+        SELECT d.id AS doc_id, d.user_id, d.title, b.vendor_name, b.total_amount, b.due_date, b.currency,
+               DATEDIFF(b.due_date, CURDATE()) AS days_left
+        FROM bills b
+        JOIN documents d ON d.id = b.document_id
+        WHERE d.isdelete = 0
+          AND b.payment_status = 'unpaid'
+          AND b.due_date IS NOT NULL
+          AND b.due_date BETWEEN CURDATE() AND DATE_ADD(CURDATE(), INTERVAL 3 DAY)
+    ";
+    $dueBills = $pdo->query($dueBillsSql)->fetchAll(PDO::FETCH_ASSOC);
+
+    foreach ($dueBills as $b) {
+        $uId = (int)$b['user_id'];
+        $docId = (int)$b['doc_id'];
+        $days = (int)$b['days_left'];
+        $vendor = $b['vendor_name'] ?: $b['title'];
+        $curr = $b['currency'] ?: '₹';
+        $dueStr = $days === 0 ? "today" : ($days === 1 ? "tomorrow" : "in {$days} days");
+
+        $notifTitle = "💰 Bill Due {$dueStr}: {$vendor}";
+        $notifMsg   = "Payment of {$curr}{$b['total_amount']} is due {$dueStr}. Tap to view.";
+
+        $checkNotifStmt->execute([$uId, 'document_reminder', (string)$docId]);
+        if (!$checkNotifStmt->fetch()) {
+            $insertNotifStmt->execute([$uId, $notifTitle, $notifMsg, 'document_reminder', (string)$docId]);
+            sendFcmNotification([$uId], $notifTitle, $notifMsg, [
+                'type'            => 'document_reminder',
+                'document_id'     => (string)$docId,
+                'reference_token' => (string)$docId,
+            ]);
+            $totalPushes++;
+        }
+    }
+
     response(true, "Daily reminders executed successfully", [
         'pushes_dispatched' => $totalPushes,
         'timestamp' => $now

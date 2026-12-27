@@ -11,21 +11,10 @@ require_once __DIR__ . "/../config/database.php";
  * Automatically fetches user device tokens from `users.fcm_token` in MySQL.
  */
 
-function getFcmAccessToken(): ?string {
-    // 1. Check cached token in sys temp dir
-    $cacheFile = sys_get_temp_dir() . '/gentree_fcm_token_' . md5(__DIR__) . '.json';
-    if (file_exists($cacheFile)) {
-        $cached = json_decode(file_get_contents($cacheFile), true);
-        if ($cached && isset($cached['access_token']) && isset($cached['expires_at'])) {
-            if ($cached['expires_at'] > time() + 60) {
-                return $cached['access_token'];
-            }
-        }
-    }
-
-    // 2. Locate Service Account Credentials
-    $sa = null;
+function loadFcmServiceAccount(): ?array {
     $possibleFiles = [
+        __DIR__ . '/../config/firebase-admin.json',
+        __DIR__ . '/../config/firebase_service_account.json',
         __DIR__ . '/../config/service-account.json',
         __DIR__ . '/../config/firebase-service-account.json',
         __DIR__ . '/../../service-account.json',
@@ -34,25 +23,51 @@ function getFcmAccessToken(): ?string {
     foreach ($possibleFiles as $f) {
         if (file_exists($f)) {
             $sa = json_decode(file_get_contents($f), true);
-            if ($sa && isset($sa['private_key']) && isset($sa['client_email'])) {
-                break;
+            if ($sa && !empty($sa['private_key']) && !empty($sa['client_email'])) {
+                return $sa;
             }
         }
     }
 
+    foreach (['FIREBASE_CREDENTIALS', 'FIREBASE_SERVICE_ACCOUNT'] as $envKey) {
+        $envSa = getenv($envKey);
+        if (!$envSa) continue;
+        $trimmed = trim($envSa);
+        if (str_starts_with($trimmed, '{')) {
+            $sa = json_decode($trimmed, true);
+        } elseif (file_exists($trimmed)) {
+            $sa = json_decode(file_get_contents($trimmed), true);
+        } else {
+            $sa = null;
+        }
+        if ($sa && !empty($sa['private_key']) && !empty($sa['client_email'])) {
+            return $sa;
+        }
+    }
+
+    return null;
+}
+
+function getFcmAccessToken(?string &$resolvedProjectId = null): ?string {
+    // 1. Locate Service Account Credentials
+    $sa = loadFcmServiceAccount();
     if (!$sa) {
-        $envSa = getenv('FIREBASE_SERVICE_ACCOUNT');
-        if ($envSa) {
-            if (file_exists($envSa)) {
-                $sa = json_decode(file_get_contents($envSa), true);
-            } else {
-                $sa = json_decode($envSa, true);
-            }
-        }
+        return null;
     }
 
-    if (!$sa || empty($sa['private_key']) || empty($sa['client_email'])) {
-        return null;
+    if (!empty($sa['project_id'])) {
+        $resolvedProjectId = $sa['project_id'];
+    }
+
+    // 2. Check cached token in sys temp dir (keyed by client_email)
+    $cacheFile = sys_get_temp_dir() . '/gentree_fcm_token_' . md5($sa['client_email']) . '.json';
+    if (file_exists($cacheFile)) {
+        $cached = json_decode(file_get_contents($cacheFile), true);
+        if ($cached && isset($cached['access_token']) && isset($cached['expires_at'])) {
+            if ($cached['expires_at'] > time() + 60) {
+                return $cached['access_token'];
+            }
+        }
     }
 
     // 3. Create RS256 signed JWT assertion
@@ -158,8 +173,9 @@ function sendFcmNotification($userIds, string $title, string $body, array $dataP
     $deadTokens   = [];
 
     // 2. Try HTTP v1 API first (Google Service Account)
-    $accessToken = getFcmAccessToken();
-    $projectId = getenv('FIREBASE_PROJECT_ID') ?: 'gentree-e1a39';
+    $projectId = getenv('FIREBASE_PROJECT_ID') ?: null;
+    $accessToken = getFcmAccessToken($projectId);
+    $projectId = $projectId ?: 'gentree-e1a39';
 
     if ($accessToken) {
         $url = "https://fcm.googleapis.com/v1/projects/{$projectId}/messages:send";
