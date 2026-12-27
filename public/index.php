@@ -100,12 +100,15 @@ $routes = [
     'POST events/update'       => '../Controllers/events/update.php',
     'POST events/delete'       => '../Controllers/events/delete.php',
     'POST events/upload_image' => '../Controllers/events/upload_image.php',
+    'POST events/celebrations' => '../Controllers/events/celebrations.php',
 
     // NOTIFICATION
     'GET notifications/list'             => '../Controllers/notifications/list.php',
     'POST notifications/mark-read'       => '../Controllers/notifications/mark-read.php',
     'GET notifications/send_reminders'   => '../Controllers/notifications/send_reminders.php',
     'POST notifications/send_reminders'  => '../Controllers/notifications/send_reminders.php',
+    'GET notifications/preferences'      => '../Controllers/notifications/preferences.php',
+    'POST notifications/preferences'     => '../Controllers/notifications/preferences.php',
 
     // Chat
     'GET Chat/get_contacts'   => '../Controllers/Chat/get_contacts.php',

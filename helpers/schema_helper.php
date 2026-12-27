@@ -300,3 +300,104 @@ function ensureRasoiSchema(PDO $pdo, bool $force = false): array {
         ];
     }
 }
+
+/**
+ * Safely extends life_events, relationships, and notification_preferences
+ * for Unified Family Events & Celebrations without modifying existing data.
+ */
+function ensureCelebrationsSchema(PDO $pdo, bool $force = false): array {
+    $flagFile = sys_get_temp_dir() . '/.celebrations_schema_migrated_v1';
+    if (!$force && file_exists($flagFile)) {
+        return ['status' => true, 'cached' => true];
+    }
+
+    $added = [];
+    $existing = [];
+
+    try {
+        // 1. life_events columns
+        $eventCols = $pdo->query("SHOW COLUMNS FROM `life_events`")->fetchAll(PDO::FETCH_COLUMN);
+        $neededEventCols = [
+            'event_category'      => "ADD COLUMN `event_category` VARCHAR(50) NOT NULL DEFAULT 'other' AFTER `audience_type`",
+            'start_time'          => "ADD COLUMN `start_time` TIME NULL DEFAULT NULL AFTER `date_precision`",
+            'end_time'            => "ADD COLUMN `end_time` TIME NULL DEFAULT NULL AFTER `start_time`",
+            'venue_name'          => "ADD COLUMN `venue_name` VARCHAR(255) NULL DEFAULT NULL AFTER `end_time`",
+            'organizer_member_id' => "ADD COLUMN `organizer_member_id` INT UNSIGNED NULL DEFAULT NULL AFTER `location`",
+            'is_recurring'        => "ADD COLUMN `is_recurring` TINYINT(1) NOT NULL DEFAULT 0 AFTER `emoji`",
+            'recurrence_type'     => "ADD COLUMN `recurrence_type` ENUM('none','yearly') NOT NULL DEFAULT 'none' AFTER `is_recurring`",
+            'status'              => "ADD COLUMN `status` VARCHAR(30) NOT NULL DEFAULT 'scheduled' AFTER `recurrence_type`",
+            'updated_at'          => "ADD COLUMN `updated_at` TIMESTAMP NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP AFTER `created_at`",
+        ];
+
+        foreach ($neededEventCols as $col => $alterSql) {
+            if (!in_array($col, $eventCols, true)) {
+                $pdo->exec("ALTER TABLE `life_events` {$alterSql}");
+                $added[] = "life_events.{$col}";
+            } else {
+                $existing[] = "life_events.{$col}";
+            }
+        }
+
+        // Backfill seeded birthday life_events once cleanly
+        $pdo->exec("
+            UPDATE `life_events`
+            SET `event_category` = 'birthday',
+                `is_recurring` = 1,
+                `recurrence_type` = 'yearly'
+            WHERE `emoji` = '🎂'
+              AND (`event_category` IS NULL OR `event_category` = 'other')
+        ");
+
+        // 2. relationships.marriage_date column
+        $relCols = $pdo->query("SHOW COLUMNS FROM `relationships`")->fetchAll(PDO::FETCH_COLUMN);
+        if (!in_array('marriage_date', $relCols, true)) {
+            $pdo->exec("ALTER TABLE `relationships` ADD COLUMN `marriage_date` DATE NULL DEFAULT NULL AFTER `relation_type`");
+            $added[] = 'relationships.marriage_date';
+        } else {
+            $existing[] = 'relationships.marriage_date';
+        }
+
+        // 3. Indexes (check SHOW INDEX to stay MySQL 5.7/8.0 compatible)
+        $eventIdx = $pdo->query("SHOW INDEX FROM `life_events`")->fetchAll(PDO::FETCH_COLUMN, 2);
+        if (!in_array('idx_life_events_cat_date', $eventIdx, true)) {
+            $pdo->exec("ALTER TABLE `life_events` ADD INDEX `idx_life_events_cat_date` (`event_category`, `event_date`)");
+            $added[] = 'idx_life_events_cat_date';
+        }
+
+        $relIdx = $pdo->query("SHOW INDEX FROM `relationships`")->fetchAll(PDO::FETCH_COLUMN, 2);
+        if (!in_array('idx_rel_marriage', $relIdx, true)) {
+            $pdo->exec("ALTER TABLE `relationships` ADD INDEX `idx_rel_marriage` (`relation_type`, `marriage_date`)");
+            $added[] = 'idx_rel_marriage';
+        }
+
+        // 4. notification_preferences table
+        $pdo->exec("
+            CREATE TABLE IF NOT EXISTS `notification_preferences` (
+              `user_id` INT UNSIGNED NOT NULL,
+              `birthday_reminders` TINYINT(1) NOT NULL DEFAULT 1,
+              `anniversary_reminders` TINYINT(1) NOT NULL DEFAULT 1,
+              `event_reminders` TINYINT(1) NOT NULL DEFAULT 1,
+              `festival_reminders` TINYINT(1) NOT NULL DEFAULT 1,
+              `document_reminders` TINYINT(1) NOT NULL DEFAULT 1,
+              `reminder_days_json` VARCHAR(100) NOT NULL DEFAULT '[7,3,1,0]',
+              `timezone` VARCHAR(64) NOT NULL DEFAULT 'Asia/Kolkata',
+              `updated_at` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+              PRIMARY KEY (`user_id`)
+            ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+        ");
+
+        @file_put_contents($flagFile, (string)time());
+
+        return [
+            'status' => true,
+            'added' => $added,
+            'existing' => $existing,
+        ];
+    } catch (Throwable $e) {
+        error_log("[ensureCelebrationsSchema Error] " . $e->getMessage());
+        return [
+            'status' => false,
+            'error' => $e->getMessage(),
+        ];
+    }
+}

@@ -4,11 +4,15 @@ header("Content-Type: application/json");
 require_once __DIR__ . "/../../config/database.php";
 require_once __DIR__ . "/../../helpers/auth_helper.php";
 require_once __DIR__ . "/../../helpers/response.php";
+require_once __DIR__ . "/../../helpers/schema_helper.php";
+require_once __DIR__ . "/../../helpers/celebration_helper.php";
 
 $user = getAuthUser();
 if (!$user || empty($user['id'])) {
     response(false, "Unauthorized", null, 401);
 }
+
+ensureCelebrationsSchema($pdo);
 
 $input = json_decode(file_get_contents("php://input"), true);
 $eventId = (int)($input['event_id'] ?? 0);
@@ -23,14 +27,22 @@ if (!$eventId) {
 $stmt = $pdo->prepare("
     SELECT
         e.id,
+        e.event_category,
         e.title,
         e.description,
         e.emoji,
         e.event_date,
         e.date_precision,
+        e.start_time,
+        e.end_time,
+        e.venue_name,
         e.location,
+        e.organizer_member_id,
         e.cover_image,
         e.audience_type,
+        e.is_recurring,
+        e.recurrence_type,
+        e.status,
         e.created_at,
 
         fm.id AS creator_id,
@@ -160,17 +172,25 @@ if (!empty($event['creator_id'])) {
 ------------------------------------------------- */
 response(true, "Event details fetched successfully", [
     "event" => [
-        "event_id"      => (int)$event['id'],
-        "title"         => $event['title'],
-        "description"   => $event['description'],
-        "emoji"         => $event['emoji'],
-        "event_date"    => $event['event_date'],
-        "date_precision"=> $event['date_precision'],
-        "location"      => $event['location'],
-        "cover_image"   => $event['cover_image'],
-        "audience_type" => $event['audience_type'],
-        "created_at"    => $event['created_at'],
-        "is_owner" => $isOwner,
+        "event_id"            => (int)$event['id'],
+        "event_category"      => normalizeEventCategory($event['event_category'] ?? null, $event['title'], $event['description'], $event['emoji']),
+        "title"               => $event['title'],
+        "description"         => $event['description'],
+        "emoji"               => $event['emoji'],
+        "event_date"          => $event['event_date'],
+        "date_precision"      => $event['date_precision'],
+        "start_time"          => $event['start_time'],
+        "end_time"            => $event['end_time'],
+        "venue_name"          => $event['venue_name'],
+        "location"            => $event['location'],
+        "organizer_member_id" => $event['organizer_member_id'] ? (int)$event['organizer_member_id'] : (int)$event['creator_id'],
+        "cover_image"         => $event['cover_image'],
+        "audience_type"       => $event['audience_type'],
+        "is_recurring"        => (bool)($event['is_recurring'] ?? 0),
+        "recurrence_type"     => $event['recurrence_type'] ?? 'none',
+        "status"              => $event['status'] ?? 'scheduled',
+        "created_at"          => $event['created_at'],
+        "is_owner"            => $isOwner,
 
         "creator" => [
             "id"     => (int)$event['creator_id'],

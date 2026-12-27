@@ -8,8 +8,10 @@ header("Content-Type: application/json");
 require_once __DIR__ . "/../../config/database.php";
 require_once __DIR__ . "/../../helpers/response.php";
 require_once __DIR__ . "/../../helpers/auth_helper.php";
+require_once __DIR__ . "/../../helpers/schema_helper.php";
 
 $user = getAuthUser();
+ensureCelebrationsSchema($pdo);
 
 $input = json_decode(file_get_contents("php://input"), true);
 
@@ -65,7 +67,9 @@ $children = $childrenStmt->fetchAll(PDO::FETCH_ASSOC);
 $spouseStmt = $pdo->prepare("
     SELECT 
         fm.id,
-        CONCAT(fm.first_name, ' ', fm.last_name) AS name
+        CONCAT(fm.first_name, ' ', fm.last_name) AS name,
+        fm.avatar_url,
+        r.marriage_date
     FROM relationships r
     JOIN family_members fm 
       ON (fm.id = r.related_person_id OR fm.id = r.person_id)
@@ -73,6 +77,7 @@ $spouseStmt = $pdo->prepare("
       AND r.is_active = 1
       AND (r.person_id = ? OR r.related_person_id = ?)
       AND fm.id != ?
+    ORDER BY r.marriage_date DESC
     LIMIT 1
 ");
 $spouseStmt->execute([$memberId, $memberId, $memberId]);

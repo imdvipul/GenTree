@@ -5,11 +5,15 @@ require_once __DIR__ . "/../../config/database.php";
 require_once __DIR__ . "/../../helpers/auth_helper.php";
 require_once __DIR__ . "/../../helpers/response.php";
 require_once __DIR__ . "/../../helpers/fcm_helper.php";
+require_once __DIR__ . "/../../helpers/schema_helper.php";
+require_once __DIR__ . "/../../helpers/celebration_helper.php";
 
 $user = getAuthUser();
 if (!$user || empty($user['id'])) {
     response(false, "Unauthorized", null, 401);
 }
+
+ensureCelebrationsSchema($pdo);
 
 $input = json_decode(file_get_contents("php://input"), true);
 
@@ -55,29 +59,62 @@ try {
     }
 
     /* ---------------- CREATE EVENT ---------------- */
+    $category = normalizeEventCategory(
+        $input['event_category'] ?? null,
+        $title,
+        $input['description'] ?? null,
+        $input['emoji'] ?? null
+    );
+    $isRecurring = isset($input['is_recurring'])
+        ? (int)(bool)$input['is_recurring']
+        : (in_array($category, ['birthday', 'anniversary'], true) ? 1 : 0);
+    $recurrenceType = ($input['recurrence_type'] ?? ($isRecurring ? 'yearly' : 'none')) === 'yearly'
+        ? 'yearly'
+        : 'none';
+    $organizerMemberId = !empty($input['organizer_member_id'])
+        ? (int)$input['organizer_member_id']
+        : $creatorMemberId;
+    $status = trim((string)($input['status'] ?? 'scheduled')) ?: 'scheduled';
+
     $stmt = $pdo->prepare("
         INSERT INTO life_events (
             member_id,
             audience_type,
+            event_category,
             title,
             description,
             event_date,
             date_precision,
+            start_time,
+            end_time,
+            venue_name,
             location,
-            emoji
+            organizer_member_id,
+            emoji,
+            is_recurring,
+            recurrence_type,
+            status
         )
-        VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
     ");
 
     $stmt->execute([
         $creatorMemberId,
         $audienceType,
+        $category,
         $title,
         $input['description'] ?? null,
         $input['event_date'] ?? null,
-        $input['date_precision'] ?? null,
+        $input['date_precision'] ?? 'day',
+        $input['start_time'] ?? null,
+        $input['end_time'] ?? null,
+        $input['venue_name'] ?? null,
         $input['location'] ?? null,
-        $input['emoji'] ?? null
+        $organizerMemberId,
+        $input['emoji'] ?? null,
+        $isRecurring,
+        $recurrenceType,
+        $status
     ]);
 
     $eventId = (int)$pdo->lastInsertId();

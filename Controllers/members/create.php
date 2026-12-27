@@ -5,11 +5,14 @@ require_once __DIR__ . "/../../config/database.php";
 require_once __DIR__ . "/../../helpers/response.php";
 require_once __DIR__ . "/../../helpers/auth_helper.php";
 require_once __DIR__ . "/../../helpers/fcm_helper.php";
+require_once __DIR__ . "/../../helpers/schema_helper.php";
 
 $user = getAuthUser();
 if (!$user || !isset($user['id'])) {
     response(false, "Unauthorized", null, 401);
 }
+
+ensureCelebrationsSchema($pdo);
 
 $input = json_decode(file_get_contents("php://input"), true);
 if (!$input) {
@@ -75,21 +78,22 @@ try {
         return (bool)$stmt->fetchColumn();
     }
 
-    function addRelationSafe($pdo, $familyId, $from, $to, $type) {
+    function addRelationSafe($pdo, $familyId, $from, $to, $type, $marriageDate = null) {
         if (!$from || !$to || $from == $to) return;
 
         $stmt = $pdo->prepare("
             INSERT IGNORE INTO relationships
-            (family_id, person_id, related_person_id, relation_type)
-            VALUES (?, ?, ?, ?)
+            (family_id, person_id, related_person_id, relation_type, marriage_date)
+            VALUES (?, ?, ?, ?, ?)
         ");
-        $stmt->execute([$familyId, $from, $to, $type]);
+        $stmt->execute([$familyId, $from, $to, $type, $marriageDate]);
     }
 
     /* ---------- 4️⃣ RELATIONSHIPS ---------- */
-    $parents  = $input['parents'] ?? [];
-    $children = $input['children'] ?? [];
-    $spouse   = (int)($input['spouse'] ?? 0);
+    $parents      = $input['parents'] ?? [];
+    $children     = $input['children'] ?? [];
+    $spouse       = (int)($input['spouse'] ?? 0);
+    $marriageDate = !empty($input['marriage_date']) ? $input['marriage_date'] : null;
 
     foreach ($parents as $p) {
         if (memberInFamily($pdo, $familyId, $p)) {
@@ -106,8 +110,8 @@ try {
     }
 
     if ($spouse && memberInFamily($pdo, $familyId, $spouse)) {
-        addRelationSafe($pdo, $familyId, $memberId, $spouse, 'spouse');
-        addRelationSafe($pdo, $familyId, $spouse, $memberId, 'spouse');
+        addRelationSafe($pdo, $familyId, $memberId, $spouse, 'spouse', $marriageDate);
+        addRelationSafe($pdo, $familyId, $spouse, $memberId, 'spouse', $marriageDate);
     }
 
     /* ---------- 5️⃣ AUTO BIRTHDAY EVENT CREATION ---------- */
@@ -117,21 +121,23 @@ try {
             INSERT INTO life_events (
                 member_id,
                 audience_type,
+                event_category,
                 title,
                 description,
                 event_date,
                 emoji,
+                is_recurring,
+                recurrence_type,
                 iddelete
             )
-            VALUES (?, ?, ?, ?, ?, ?, 0)
+            VALUES (?, ?, 'birthday', ?, ?, ?, '🎂', 1, 'yearly', 0)
         ");
         $stmt->execute([
             $memberId,
             'family',
             "{$first}'s Birthday",
             "Celebrating {$first}'s Birthday! 🎂",
-            $birthDate,
-            '🎂'
+            $birthDate
         ]);
         $eventId = (int)$pdo->lastInsertId();
 

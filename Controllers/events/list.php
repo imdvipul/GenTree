@@ -4,11 +4,15 @@ header("Content-Type: application/json");
 require_once __DIR__ . "/../../config/database.php";
 require_once __DIR__ . "/../../helpers/auth_helper.php";
 require_once __DIR__ . "/../../helpers/response.php";
+require_once __DIR__ . "/../../helpers/schema_helper.php";
+require_once __DIR__ . "/../../helpers/celebration_helper.php";
 
 $user = getAuthUser();
 if (!$user || empty($user['id'])) {
     response(false, "Unauthorized", null, 401);
 }
+
+ensureCelebrationsSchema($pdo);
 
 $input = json_decode(file_get_contents("php://input"), true);
 
@@ -22,6 +26,7 @@ $familyId  = isset($input['family_id']) ? (int)$input['family_id'] : null;
 $startDate = $input['start_date'] ?? null;
 $endDate   = $input['end_date'] ?? null;
 $preset    = $input['preset'] ?? null;
+$category  = !empty($input['event_category']) ? strtolower(trim((string)$input['event_category'])) : null;
 
 /* ---------------- DATE PRESETS ---------------- */
 if ($preset === 'this_week') {
@@ -80,16 +85,30 @@ if ($endDate) {
     $params[] = $endDate;
 }
 
+if ($category && in_array($category, allowedEventCategories(), true)) {
+    $where .= " AND e.event_category = ?";
+    $params[] = $category;
+}
+
 /* ---------------- MAIN QUERY ---------------- */
 $sql = "
 SELECT
     e.id,
+    e.event_category,
     e.title,
     e.description,
     e.event_date,
+    e.start_time,
+    e.end_time,
+    e.venue_name,
     e.location,
+    e.organizer_member_id,
     e.cover_image,
+    e.emoji,
     e.audience_type,
+    e.is_recurring,
+    e.recurrence_type,
+    e.status,
     e.created_at,
     fm.id AS creator_id,
     CONCAT(fm.first_name, ' ', fm.last_name) AS creator_name,
@@ -155,13 +174,22 @@ foreach ($events as $e) {
     $id = (int)$e['id'];
 
     $list[] = [
-        "event_id" => $id,
-        "title" => $e['title'],
-        "audience_type" => $e['audience_type'],
-        "event_image_path" => $e['cover_image'],
-        "location" => $e['location'],
-        "event_date" => $e['event_date'],
-        "description" => $e['description'],
+        "event_id"            => $id,
+        "event_category"      => normalizeEventCategory($e['event_category'] ?? null, $e['title'], $e['description'], $e['emoji'] ?? null),
+        "title"               => $e['title'],
+        "audience_type"       => $e['audience_type'],
+        "event_image_path"    => $e['cover_image'],
+        "venue_name"          => $e['venue_name'] ?? null,
+        "location"            => $e['location'],
+        "event_date"          => $e['event_date'],
+        "start_time"          => $e['start_time'] ?? null,
+        "end_time"            => $e['end_time'] ?? null,
+        "emoji"               => $e['emoji'] ?? null,
+        "organizer_member_id" => !empty($e['organizer_member_id']) ? (int)$e['organizer_member_id'] : (int)$e['creator_id'],
+        "is_recurring"        => (bool)($e['is_recurring'] ?? 0),
+        "recurrence_type"     => $e['recurrence_type'] ?? 'none',
+        "status"              => $e['status'] ?? 'scheduled',
+        "description"         => $e['description'],
         "creator" => [
             "id" => (int)$e['creator_id'],
             "name" => $e['creator_name'],

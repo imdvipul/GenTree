@@ -5,8 +5,10 @@ require_once __DIR__ . "/../../config/database.php";
 require_once __DIR__ . "/../../helpers/response.php";
 require_once __DIR__ . "/../../helpers/auth_helper.php";
 require_once __DIR__ . "/../../helpers/fcm_helper.php";
+require_once __DIR__ . "/../../helpers/schema_helper.php";
 
 $user = getAuthUser();
+ensureCelebrationsSchema($pdo);
 $input = json_decode(file_get_contents("php://input"), true);
 
 $memberId = (int)($input['member_id'] ?? 0);
@@ -66,19 +68,20 @@ try {
     ")->execute([$familyId, $memberId, $memberId]);
 
     /* ---------- RELATION INSERT ---------- */
-    function insertRelation(PDO $pdo, int $familyId, int $from, int $to, string $type) {
+    function insertRelation(PDO $pdo, int $familyId, int $from, int $to, string $type, ?string $marriageDate = null) {
         if (!$from || !$to || $from === $to) return;
 
         $pdo->prepare("
             INSERT INTO relationships
-            (family_id, person_id, related_person_id, relation_type)
-            VALUES (?, ?, ?, ?)
-        ")->execute([$familyId, $from, $to, $type]);
+            (family_id, person_id, related_person_id, relation_type, marriage_date)
+            VALUES (?, ?, ?, ?, ?)
+        ")->execute([$familyId, $from, $to, $type, $marriageDate]);
     }
 
-    $parents  = $input['parents'] ?? [];
-    $children = $input['children'] ?? [];
-    $spouse   = (int)($input['spouse'] ?? 0);
+    $parents      = $input['parents'] ?? [];
+    $children     = $input['children'] ?? [];
+    $spouse       = (int)($input['spouse'] ?? 0);
+    $marriageDate = !empty($input['marriage_date']) ? $input['marriage_date'] : null;
 
     foreach ($parents as $pid) {
         insertRelation($pdo, $familyId, $pid, $memberId, 'parent');
@@ -91,8 +94,8 @@ try {
     }
 
     if ($spouse && $spouse !== $memberId) {
-        insertRelation($pdo, $familyId, $memberId, $spouse, 'spouse');
-        insertRelation($pdo, $familyId, $spouse, $memberId, 'spouse');
+        insertRelation($pdo, $familyId, $memberId, $spouse, 'spouse', $marriageDate);
+        insertRelation($pdo, $familyId, $spouse, $memberId, 'spouse', $marriageDate);
     }
 
     /* ---------- SYNC BIRTHDAY LIFE EVENT ---------- */
@@ -121,9 +124,12 @@ try {
             // Update existing event
             $stmt = $pdo->prepare("
                 UPDATE life_events SET 
+                    event_category = 'birthday',
                     title = ?,
                     description = ?,
-                    event_date = ?
+                    event_date = ?,
+                    is_recurring = 1,
+                    recurrence_type = 'yearly'
                 WHERE id = ?
             ");
             $stmt->execute([
@@ -138,21 +144,23 @@ try {
                 INSERT INTO life_events (
                     member_id,
                     audience_type,
+                    event_category,
                     title,
                     description,
                     event_date,
                     emoji,
+                    is_recurring,
+                    recurrence_type,
                     iddelete
                 )
-                VALUES (?, ?, ?, ?, ?, ?, 0)
+                VALUES (?, ?, 'birthday', ?, ?, ?, '🎂', 1, 'yearly', 0)
             ");
             $stmt->execute([
                 $memberId,
                 'family',
                 "{$firstName}'s Birthday",
                 "Celebrating {$firstName}'s Birthday! 🎂",
-                $birthDate,
-                '🎂'
+                $birthDate
             ]);
             $newEventId = (int)$pdo->lastInsertId();
 
