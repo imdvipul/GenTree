@@ -4,24 +4,26 @@
  * Load a value from .env file (simple key=value parser).
  * Falls back to getenv() / $_ENV if not found in file.
  */
-function env(string $key, string $default = ''): string {
-    static $loaded = false;
-    static $vars   = [];
+if (!function_exists('env')) {
+    function env(string $key, string $default = ''): string {
+        static $loaded = false;
+        static $vars   = [];
 
-    if (!$loaded) {
-        $loaded = true;
-        $envFile = __DIR__ . '/../.env';
-        if (file_exists($envFile)) {
-            foreach (file($envFile, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES) as $line) {
-                if (str_starts_with(trim($line), '#')) continue;
-                if (!str_contains($line, '='))        continue;
-                [$k, $v] = explode('=', $line, 2);
-                $vars[trim($k)] = trim($v);
+        if (!$loaded) {
+            $loaded = true;
+            $envFile = __DIR__ . '/../.env';
+            if (file_exists($envFile)) {
+                foreach (file($envFile, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES) as $line) {
+                    if (str_starts_with(trim($line), '#')) continue;
+                    if (!str_contains($line, '='))        continue;
+                    [$k, $v] = explode('=', $line, 2);
+                    $vars[trim($k)] = trim($v);
+                }
             }
         }
-    }
 
-    return $vars[$key] ?? (getenv($key) ?: $default);
+        return $vars[$key] ?? (getenv($key) ?: $default);
+    }
 }
 
 function generateJWT(array $payload, int $expireHours = 1500): string {
