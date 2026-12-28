@@ -72,6 +72,57 @@ function getAuthUser()
     ];
 }
 
+/**
+ * Returns optimal password hashing algorithm + options (Argon2id when available).
+ */
+function passwordHashSpec(): array {
+    if (defined('PASSWORD_ARGON2ID')) {
+        return [
+            'algo'    => PASSWORD_ARGON2ID,
+            'options' => [
+                'memory_cost' => 65536, // 64 MiB (safe for t3.micro 916MB RAM)
+                'time_cost'   => 3,
+                'threads'     => 1,
+            ],
+        ];
+    }
+
+    return [
+        'algo'    => PASSWORD_BCRYPT,
+        'options' => ['cost' => 11],
+    ];
+}
+
+/**
+ * Hashes a password with Argon2id (or secure fallback).
+ */
+function hashPasswordSecure(string $plainPassword): string {
+    $spec = passwordHashSpec();
+    return password_hash($plainPassword, $spec['algo'], $spec['options']);
+}
+
+/**
+ * Upgrades legacy bcrypt hashes to Argon2id transparently upon successful login.
+ */
+function upgradePasswordHashIfNeeded(PDO $pdo, int $userId, string $plainPassword, string $storedHash): void {
+    if ($userId <= 0 || $plainPassword === '' || $storedHash === '') {
+        return;
+    }
+
+    $spec = passwordHashSpec();
+    if (!password_needs_rehash($storedHash, $spec['algo'], $spec['options'])) {
+        return;
+    }
+
+    try {
+        $newHash = password_hash($plainPassword, $spec['algo'], $spec['options']);
+        $stmt = $pdo->prepare("UPDATE users SET password = ? WHERE id = ? LIMIT 1");
+        $stmt->execute([$newHash, $userId]);
+    } catch (Throwable $e) {
+        error_log("[Auth] Password rehash skipped for user {$userId}: " . $e->getMessage());
+    }
+}
+
 
 
 

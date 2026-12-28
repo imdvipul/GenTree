@@ -4,6 +4,7 @@ header("Content-Type: application/json");
 require_once __DIR__ . "/../../config/database.php";
 require_once __DIR__ . "/../../helpers/response.php";
 require_once __DIR__ . "/../../helpers/auth_helper.php";
+require_once __DIR__ . "/../../helpers/rbac_helper.php";
 
 $user = getAuthUser();
 
@@ -13,6 +14,8 @@ $familyId = (int)($input['family_id'] ?? 0);
 if (!$familyId) {
     response(false, "Family ID required", null, 400);
 }
+
+requireFamilyMembership($pdo, (int)$user['id'], $familyId);
 
 /*
 |--------------------------------------------------------------------------

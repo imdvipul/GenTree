@@ -5,8 +5,12 @@ require_once __DIR__ . "/../../config/database.php";
 require_once __DIR__ . "/../../config/firebase.php";
 require_once __DIR__ . "/../../helpers/response.php";
 require_once __DIR__ . "/../../helpers/jwt_helper.php";
+require_once __DIR__ . "/../../helpers/auth_helper.php";
+require_once __DIR__ . "/../../helpers/rate_limit_helper.php";
 require_once __DIR__ . "/../../models/User.php";
 require_once __DIR__ . "/../../models/FamilyMember.php";
+
+enforceRateLimit($pdo, 'auth_google', 15, 60);
 
 $input = json_decode(file_get_contents("php://input"), true);
 $idToken = $input['id_token'] ?? '';
@@ -21,6 +25,8 @@ $ch = curl_init();
 curl_setopt($ch, CURLOPT_URL, $url);
 curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
 curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, true);
+curl_setopt($ch, CURLOPT_CONNECTTIMEOUT, 5);
+curl_setopt($ch, CURLOPT_TIMEOUT, 10);
 $response = curl_exec($ch);
 $httpCode = curl_getinfo($ch, CURLINFO_HTTP_CODE);
 
@@ -47,7 +53,7 @@ $user = $userModel->findByEmail($email);
 
 if (!$user) {
     // 2. If user doesn't exist, create a new one
-    $passwordPlaceholder = password_hash(bin2hex(random_bytes(16)), PASSWORD_BCRYPT);
+    $passwordPlaceholder = hashPasswordSecure(bin2hex(random_bytes(16)));
     $created = $userModel->create([
         'first_name'   => $firstName,
         'last_name'    => $lastName,

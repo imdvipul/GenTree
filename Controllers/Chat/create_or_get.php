@@ -13,7 +13,24 @@ $userId = (int)$user['id'];
 $data = json_decode(file_get_contents("php://input"), true);
 $peerId = (int)($data['peer_id'] ?? 0);
 
-if (!$peerId) response(false, "Peer required");
+if (!$peerId) response(false, "Peer required", null, 400);
+if ($peerId === $userId) response(false, "Cannot create direct chat with yourself", null, 400);
+
+// Ensure peer shares at least one active family with caller
+$sharedStmt = $pdo->prepare("
+    SELECT 1
+    FROM family_memberships a
+    JOIN family_memberships b ON a.family_id = b.family_id
+    WHERE a.user_id = ?
+      AND b.user_id = ?
+      AND (a.status = 'active' OR a.status IS NULL OR a.status = '')
+      AND (b.status = 'active' OR b.status IS NULL OR b.status = '')
+    LIMIT 1
+");
+$sharedStmt->execute([$userId, $peerId]);
+if (!$sharedStmt->fetchColumn()) {
+    response(false, "You can only chat with members of your families", null, 403);
+}
 
 $stmt = $pdo->prepare("
 SELECT c.id FROM chats c

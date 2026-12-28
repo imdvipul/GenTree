@@ -4,6 +4,8 @@ header("Content-Type: application/json");
 require_once __DIR__ . "/../../config/database.php";
 require_once __DIR__ . "/../../helpers/response.php";
 require_once __DIR__ . "/../../helpers/auth_helper.php";
+require_once __DIR__ . "/../../helpers/rbac_helper.php";
+require_once __DIR__ . "/../../helpers/rate_limit_helper.php";
 
 require_once __DIR__ . "/../../models/User.php";
 require_once __DIR__ . "/../../models/Notification.php";
@@ -14,22 +16,36 @@ if (!$user || !$user['id']) {
     response(false, "Unauthorized", null, 401);
 }
 
-if (!$user['family_id']) {
-    response(false, "You are not part of any family");
-}
+enforceRateLimit($pdo, 'family_create_invite', 20, 60, (int)$user['id']);
 
 $input = json_decode(file_get_contents("php://input"), true);
+$targetFamilyId = (int)($input['family_id'] ?? $user['family_id'] ?? 0);
+
+if (!$targetFamilyId) {
+    response(false, "You are not part of any family", null, 400);
+}
+
+$callerRole = requireFamilyMembership(
+    $pdo,
+    (int)$user['id'],
+    $targetFamilyId,
+    ['owner', 'editor'],
+    "You do not have permission to invite members"
+);
 
 $role = $input['role'] ?? 'viewer';
 $email = trim($input['email'] ?? '');
 
-if (!$email) {
-    response(false, "Invite email is required");
+if (!$email || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
+    response(false, "Valid invite email is required", null, 400);
 }
 
-$allowedRoles = ['viewer', 'member', 'admin'];
-if (!in_array($role, $allowedRoles)) {
-    response(false, "Invalid role");
+$allowedRoles = ['viewer', 'member', 'editor', 'admin', 'owner'];
+if (!in_array($role, $allowedRoles, true)) {
+    response(false, "Invalid role", null, 400);
+}
+if (in_array($role, ['admin', 'owner'], true) && !in_array($callerRole, ['owner', 'admin'], true)) {
+    response(false, "Only a family owner can invite admins or owners", null, 403);
 }
 
 // Generate token
@@ -43,7 +59,7 @@ $stmt = $pdo->prepare("
 ");
 
 $stmt->execute([
-    $user['family_id'],
+    $targetFamilyId,
     $token,
     $role,
     $user['id'],

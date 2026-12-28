@@ -1,24 +1,34 @@
 <?php
 header("Content-Type: application/json");
 
+require_once __DIR__ . "/../../config/database.php";
 require_once __DIR__ . "/../../helpers/response.php";
 require_once __DIR__ . "/../../helpers/jwt_helper.php";
 require_once __DIR__ . "/../../helpers/auth_helper.php";
+require_once __DIR__ . "/../../helpers/rbac_helper.php";
+require_once __DIR__ . "/../../helpers/rate_limit_helper.php";
 
 // Secure user auth
 $user = getAuthUser();
+enforceRateLimit($pdo, 'documents_upload', 20, 60, (int)$user['id']);
 
 if (!isset($_FILES['document'])) {
     response(false, "No document file uploaded");
 }
 
 $file = $_FILES['document'];
-$ext  = pathinfo($file['name'], PATHINFO_EXTENSION);
-$allowed = ['jpg', 'jpeg', 'png', 'webp', 'pdf'];
-
-if (!in_array(strtolower($ext), $allowed)) {
-    response(false, "Unsupported file format. Please upload JPG, PNG, WEBP, or PDF.");
-}
+$validated = validateSafeUpload(
+    $file,
+    [
+        'jpg'  => ['image/jpeg'],
+        'jpeg' => ['image/jpeg'],
+        'png'  => ['image/png'],
+        'webp' => ['image/webp'],
+        'pdf'  => ['application/pdf'],
+    ],
+    10 * 1024 * 1024
+);
+$ext = $validated['ext'];
 
 $dir = __DIR__ . "/../../public/uploads/documents/";
 
@@ -38,6 +48,6 @@ $relativeUrl = "uploads/documents/" . $filename;
 
 response(true, "Document uploaded successfully", [
     "file_path" => $relativeUrl,
-    "mime_type" => $file['type'] ?? "application/octet-stream",
+    "mime_type" => $validated['mime'],
     "original_name" => $file['name']
 ]);

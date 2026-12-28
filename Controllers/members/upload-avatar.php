@@ -4,8 +4,11 @@ header("Content-Type: application/json");
 require_once __DIR__ . "/../../config/database.php";
 require_once __DIR__ . "/../../helpers/response.php";
 require_once __DIR__ . "/../../helpers/auth_helper.php";
+require_once __DIR__ . "/../../helpers/rbac_helper.php";
+require_once __DIR__ . "/../../helpers/rate_limit_helper.php";
 
 $user = getAuthUser();
+enforceRateLimit($pdo, 'members_upload_avatar', 20, 60, (int)$user['id']);
 
 $memberId = (int)($_POST['member_id'] ?? 0);
 
@@ -13,32 +16,40 @@ if (!$memberId || !isset($_FILES['image'])) {
     response(false, "Member ID and image required", null, 400);
 }
 
-/* Check member belongs to user's family */
+/* Check member belongs to a family where caller is owner/editor or creator */
+requireMemberAccess(
+    $pdo,
+    (int)$user['id'],
+    $memberId,
+    ['owner', 'editor'],
+    "Unauthorized member access"
+);
+
 $stmt = $pdo->prepare("
     SELECT avatar_url
     FROM family_members
-    WHERE id = ? AND user_id = ?
+    WHERE id = ? AND iddelete = 0
+    LIMIT 1
 ");
-$stmt->execute([$memberId, $user['id']]);
+$stmt->execute([$memberId]);
 $member = $stmt->fetch(PDO::FETCH_ASSOC);
 
 if (!$member) {
-    response(false, "Unauthorized member access", null, 403);
+    response(false, "Member not found", null, 404);
 }
 
 $file = $_FILES['image'];
-
-/* Max 2MB */
-if ($file['size'] > 2 * 1024 * 1024) {
-    response(false, "Image size must be less than 2MB", null, 400);
-}
-
-$allowed = ['jpg', 'jpeg', 'png', 'webp'];
-$ext = strtolower(pathinfo($file['name'], PATHINFO_EXTENSION));
-
-if (!in_array($ext, $allowed)) {
-    response(false, "Invalid image type", null, 400);
-}
+$validated = validateSafeUpload(
+    $file,
+    [
+        'jpg'  => ['image/jpeg'],
+        'jpeg' => ['image/jpeg'],
+        'png'  => ['image/png'],
+        'webp' => ['image/webp'],
+    ],
+    2 * 1024 * 1024
+);
+$ext = $validated['ext'];
 
 /* Upload directory */
 $dir = __DIR__ . "/../../public/uploads/family/members/";

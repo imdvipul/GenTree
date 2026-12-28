@@ -3,6 +3,7 @@ header("Content-Type: application/json");
 
 require_once __DIR__ . "/../../config/database.php";
 require_once __DIR__ . "/../../helpers/auth_helper.php";
+require_once __DIR__ . "/../../helpers/rbac_helper.php";
 require_once __DIR__ . "/../../helpers/response.php";
 require_once __DIR__ . "/../../helpers/fcm_helper.php";
 require_once __DIR__ . "/../../helpers/schema_helper.php";
@@ -32,13 +33,35 @@ if (!in_array($audienceType, $allowedAudiences)) {
     response(false, "Invalid audience type", null, 400);
 }
 
-/* ---------------- STRICT VALIDATION ---------------- */
-if ($audienceType === 'family' && empty($familyIds)) {
-    response(false, "family_ids required for family audience", null, 400);
+/* ---------------- STRICT VALIDATION & RBAC ---------------- */
+if ($audienceType === 'family') {
+    if (!is_array($familyIds) || empty($familyIds)) {
+        response(false, "family_ids required for family audience", null, 400);
+    }
+    foreach ($familyIds as $fid) {
+        requireFamilyMembership(
+            $pdo,
+            (int)$user['id'],
+            (int)$fid,
+            ['owner', 'editor', 'member'],
+            "You are not authorized to create events for one of the selected families"
+        );
+    }
 }
 
-if ($audienceType === 'members' && empty($memberIds)) {
-    response(false, "member_ids required for members audience", null, 400);
+if ($audienceType === 'members') {
+    if (!is_array($memberIds) || empty($memberIds)) {
+        response(false, "member_ids required for members audience", null, 400);
+    }
+    foreach ($memberIds as $mid) {
+        requireMemberAccess(
+            $pdo,
+            (int)$user['id'],
+            (int)$mid,
+            ['owner', 'editor', 'member'],
+            "You are not authorized to invite one of the selected members"
+        );
+    }
 }
 
 try {

@@ -4,6 +4,7 @@ header("Content-Type: application/json");
 require_once __DIR__ . "/../../config/database.php";
 require_once __DIR__ . "/../../helpers/response.php";
 require_once __DIR__ . "/../../helpers/auth_helper.php";
+require_once __DIR__ . "/../../helpers/rate_limit_helper.php";
 
 require_once __DIR__ . "/../../models/User.php";
 require_once __DIR__ . "/../../models/Notification.php";
@@ -15,6 +16,8 @@ $user = getAuthUser();
 if (!$user || !$user['id']) {
     response(false, "Unauthorized", null, 401);
 }
+
+enforceRateLimit($pdo, 'family_share_invite', 20, 60, (int)$user['id']);
 
 $input = json_decode(file_get_contents("php://input"), true);
 
@@ -51,7 +54,10 @@ if (!$membership) {
 
 /* Permission check */
 if (!in_array($membership['role'], ['owner', 'editor'])) {
-    response(false, "You do not have permission to invite members");
+    response(false, "You do not have permission to invite members", null, 403);
+}
+if ($role === 'owner' && strtolower((string)$membership['role']) !== 'owner') {
+    response(false, "Only a family owner can invite another owner", null, 403);
 }
 
 /* -------------------------------------------------

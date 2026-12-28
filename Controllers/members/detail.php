@@ -8,6 +8,7 @@ header("Content-Type: application/json");
 require_once __DIR__ . "/../../config/database.php";
 require_once __DIR__ . "/../../helpers/response.php";
 require_once __DIR__ . "/../../helpers/auth_helper.php";
+require_once __DIR__ . "/../../helpers/rbac_helper.php";
 require_once __DIR__ . "/../../helpers/schema_helper.php";
 
 $user = getAuthUser();
@@ -20,6 +21,8 @@ $memberId = (int)($input['member_id'] ?? 0);
 if (!$memberId) {
     response(false, "Member ID required", null, 400);
 }
+
+requireMemberAccess($pdo, (int)$user['id'], $memberId);
 
 /* ================= MEMBER ================= */
 $stmt = $pdo->prepare("

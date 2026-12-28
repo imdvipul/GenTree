@@ -4,6 +4,7 @@ header("Content-Type: application/json");
 require_once __DIR__ . "/../../config/database.php";
 require_once __DIR__ . "/../../helpers/response.php";
 require_once __DIR__ . "/../../helpers/auth_helper.php";
+require_once __DIR__ . "/../../helpers/rate_limit_helper.php";
 require_once __DIR__ . "/../../helpers/fcm_helper.php";
 
 $user = getAuthUser();
@@ -11,6 +12,8 @@ $user = getAuthUser();
 if (!$user || empty($user['id'])) {
     response(false, "Unauthorized", null, 401);
 }
+
+enforceRateLimit($pdo, 'family_accept_invite', 20, 60, (int)$user['id']);
 
 $input = json_decode(file_get_contents("php://input"), true);
 $token = $input['token'] ?? null;

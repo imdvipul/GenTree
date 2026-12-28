@@ -4,9 +4,13 @@ header("Content-Type: application/json");
 require_once __DIR__ . "/../../config/firebase.php";
 require_once __DIR__ . "/../../config/database.php";
 require_once __DIR__ . "/../../helpers/response.php";
+require_once __DIR__ . "/../../helpers/auth_helper.php";
+require_once __DIR__ . "/../../helpers/rate_limit_helper.php";
 require_once __DIR__ . "/../../models/User.php";
 
 $input = json_decode(file_get_contents("php://input"), true);
+
+enforceRateLimit($pdo, 'auth_register', 6, 300);
 
 $firstName = trim($input['first_name'] ?? '');
 $lastName  = trim($input['last_name'] ?? '');
@@ -15,8 +19,12 @@ $password  = $input['password'] ?? '';
 $phone     = trim($input['phone_number'] ?? '');
 $familyId  = $input['family_id'] ?? null;
 
-if (!$email)    response(false, "Email is required");
-if (!$password) response(false, "Password is required");
+if (!$email || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
+    response(false, "Valid email is required", null, 400);
+}
+if (!$password || strlen((string)$password) < 6) {
+    response(false, "Password must be at least 6 characters", null, 400);
+}
 
 $userModel = new User($pdo);
 
@@ -25,8 +33,8 @@ if ($userModel->findByEmail($email)) {
     response(false, "Email already exists");
 }
 
-// Hash password
-$hashedPassword = password_hash($password, PASSWORD_BCRYPT);
+// Hash password using Argon2id
+$hashedPassword = hashPasswordSecure($password);
 
 // Insert new user
 $created = $userModel->create([

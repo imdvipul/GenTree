@@ -401,3 +401,82 @@ function ensureCelebrationsSchema(PDO $pdo, bool $force = false): array {
         ];
     }
 }
+
+/**
+ * Ensures rate-limiting storage and performance indexes exist (idempotent & non-destructive).
+ */
+function ensureSecurityAndPerformanceSchema(PDO $pdo, bool $force = false): array {
+    $flagFile = sys_get_temp_dir() . '/.security_perf_schema_v1';
+    if (!$force && file_exists($flagFile)) {
+        return ['status' => true, 'cached' => true];
+    }
+
+    $added = [];
+    $existing = [];
+
+    try {
+        $pdo->exec("
+            CREATE TABLE IF NOT EXISTS `api_rate_limits` (
+              `scope_key` VARCHAR(128) NOT NULL,
+              `window_start` INT UNSIGNED NOT NULL,
+              `request_count` INT UNSIGNED NOT NULL DEFAULT 1,
+              `updated_at` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+              PRIMARY KEY (`scope_key`),
+              INDEX `idx_arl_window` (`window_start`)
+            ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+        ");
+
+        $indexesByTable = [
+            'relationships' => [
+                'idx_rel_fam_active_person'  => '(`family_id`, `is_active`, `person_id`)',
+                'idx_rel_fam_active_related' => '(`family_id`, `is_active`, `related_person_id`)',
+                'idx_rel_person_type_active' => '(`person_id`, `relation_type`, `is_active`)',
+            ],
+            'user_member_links' => [
+                'idx_uml_family_member' => '(`family_id`, `member_id`)',
+                'idx_uml_member'        => '(`member_id`)',
+            ],
+            'family_memberships' => [
+                'idx_fmship_fam_user_role' => '(`family_id`, `user_id`, `role`)',
+            ],
+            'family_members' => [
+                'idx_fm_del_fname' => '(`iddelete`, `first_name`)',
+                'idx_fm_user_del'  => '(`user_id`, `iddelete`)',
+            ],
+            'life_events' => [
+                'idx_le_del_date'   => '(`iddelete`, `event_date`)',
+                'idx_le_member_del' => '(`member_id`, `iddelete`)',
+            ],
+            'notifications' => [
+                'idx_notif_user_read_created' => '(`user_id`, `is_read`, `created_at`)',
+                'idx_notif_ref_token'         => '(`reference_token`(64))',
+            ],
+        ];
+
+        foreach ($indexesByTable as $table => $defs) {
+            $present = $pdo->query("SHOW INDEX FROM `{$table}`")->fetchAll(PDO::FETCH_COLUMN, 2);
+            foreach ($defs as $idxName => $colsSql) {
+                if (!in_array($idxName, $present, true)) {
+                    $pdo->exec("ALTER TABLE `{$table}` ADD INDEX `{$idxName}` {$colsSql}");
+                    $added[] = "{$table}.{$idxName}";
+                } else {
+                    $existing[] = "{$table}.{$idxName}";
+                }
+            }
+        }
+
+        @file_put_contents($flagFile, (string)time());
+
+        return [
+            'status'   => true,
+            'added'    => $added,
+            'existing' => $existing,
+        ];
+    } catch (Throwable $e) {
+        error_log("[ensureSecurityAndPerformanceSchema Error] " . $e->getMessage());
+        return [
+            'status' => false,
+            'error'  => $e->getMessage(),
+        ];
+    }
+}

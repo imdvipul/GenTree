@@ -1,14 +1,19 @@
 <?php
 require_once __DIR__ . "/../../config/database.php";
 require_once __DIR__ . "/../../helpers/response.php";
+require_once __DIR__ . "/../../helpers/rate_limit_helper.php";
 
 $input = json_decode(file_get_contents("php://input"), true);
 $email = trim($input['email'] ?? '');
 
-if (!$email) response(false, "Email required");
+if (!$email || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
+    response(false, "Valid email required", null, 400);
+}
 
-// Generate OTP
-$otp = rand(100000, 999999);
+enforceRateLimit($pdo, 'auth_email_otp_send', 3, 300, null, strtolower($email));
+
+// Cryptographically secure OTP
+$otp = random_int(100000, 999999);
 $expires = date("Y-m-d H:i:s", strtotime("+5 minutes"));
 
 // Delete old OTP

@@ -64,13 +64,22 @@ function verifyJWT(string $token): ?array {
         true
     );
 
-    if (!hash_equals(base64_decode($signatureEncoded), $expectedSignature)) {
+    $decodedSig = base64_decode($signatureEncoded, true);
+    if ($decodedSig === false || !hash_equals($decodedSig, $expectedSignature)) {
         return null;
     }
 
-    $payload = json_decode(base64_decode($payloadEncoded), true);
+    $payloadJson = base64_decode($payloadEncoded, true);
+    if ($payloadJson === false) {
+        return null;
+    }
 
-    if ($payload['exp'] < time()) {
+    $payload = json_decode($payloadJson, true);
+    if (!is_array($payload) || !isset($payload['exp']) || !is_numeric($payload['exp'])) {
+        return null;
+    }
+
+    if ((int)$payload['exp'] < time()) {
         return null;
     }
 

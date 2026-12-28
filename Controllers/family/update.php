@@ -4,6 +4,7 @@ header("Content-Type: application/json");
 require_once __DIR__ . "/../../config/database.php";
 require_once __DIR__ . "/../../helpers/response.php";
 require_once __DIR__ . "/../../helpers/auth_helper.php";
+require_once __DIR__ . "/../../helpers/rbac_helper.php";
 require_once __DIR__ . "/../../helpers/fcm_helper.php";
 
 $user = getAuthUser();
@@ -33,12 +34,17 @@ $coverPath = $family['cover_image'];
 
 if (!empty($_FILES['cover_image']['name'])) {
 
-    $allowed = ['jpg','jpeg','png','webp'];
-    $ext = strtolower(pathinfo($_FILES['cover_image']['name'], PATHINFO_EXTENSION));
-
-    if (!in_array($ext, $allowed)) {
-        response(false, "Invalid image type", null, 400);
-    }
+    $validated = validateSafeUpload(
+        $_FILES['cover_image'],
+        [
+            'jpg'  => ['image/jpeg'],
+            'jpeg' => ['image/jpeg'],
+            'png'  => ['image/png'],
+            'webp' => ['image/webp'],
+        ],
+        5 * 1024 * 1024
+    );
+    $ext = $validated['ext'];
 
     $uploadDir = __DIR__ . "/../../public/uploads/families/";
 

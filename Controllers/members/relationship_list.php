@@ -4,6 +4,7 @@ header("Content-Type: application/json");
 require_once __DIR__ . "/../../config/database.php";
 require_once __DIR__ . "/../../helpers/response.php";
 require_once __DIR__ . "/../../helpers/auth_helper.php";
+require_once __DIR__ . "/../../helpers/rbac_helper.php";
 
 $user = getAuthUser();
 if (!$user || !isset($user['id'])) {
@@ -19,6 +20,8 @@ $relationType = $input['relation_type'] ?? '';
 if (!$familyId || !$relationType) {
     response(false, "Missing required fields");
 }
+
+requireFamilyMembership($pdo, (int)$user['id'], $familyId);
 
 /* -------------------------------------------------
    1️⃣ Get selected members & related exclusions (if member exists)

@@ -5,8 +5,12 @@ require_once __DIR__ . "/../../config/database.php";
 require_once __DIR__ . "/../../config/firebase.php";
 require_once __DIR__ . "/../../helpers/response.php";
 require_once __DIR__ . "/../../helpers/jwt_helper.php";
+require_once __DIR__ . "/../../helpers/auth_helper.php";
+require_once __DIR__ . "/../../helpers/rate_limit_helper.php";
 require_once __DIR__ . "/../../models/User.php";
 require_once __DIR__ . "/../../models/FamilyMember.php";
+
+enforceRateLimit($pdo, 'auth_phone', 12, 60);
 
 $input = json_decode(file_get_contents("php://input"), true);
 $idToken = trim($input['id_token'] ?? '');
@@ -82,7 +86,7 @@ if (!$user) {
     $lastName  = $matchedMember ? ($matchedMember['last_name'] ?: 'Member') : substr($last10, -4);
     $familyId  = $matchedMember ? ($matchedMember['family_id'] ?? null) : null;
 
-    $passwordPlaceholder = password_hash(bin2hex(random_bytes(16)), PASSWORD_BCRYPT);
+    $passwordPlaceholder = hashPasswordSecure(bin2hex(random_bytes(16)));
     $dummyEmail = $cleanDigits . '@phone.gentree.app';
 
     // Insert user

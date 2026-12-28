@@ -5,6 +5,8 @@ require_once __DIR__ . "/../../config/database.php";
 require_once __DIR__ . "/../../config/firebase.php";
 require_once __DIR__ . "/../../helpers/response.php";
 require_once __DIR__ . "/../../helpers/jwt_helper.php";
+require_once __DIR__ . "/../../helpers/auth_helper.php";
+require_once __DIR__ . "/../../helpers/rate_limit_helper.php";
 require_once __DIR__ . "/../../models/User.php";
 require_once __DIR__ . "/../../models/FamilyMember.php";
 
@@ -12,6 +14,8 @@ $input = json_decode(file_get_contents("php://input"), true);
 
 $email    = trim($input['email'] ?? '');
 $password = $input['password'] ?? '';
+
+enforceRateLimit($pdo, 'auth_login', 12, 60, null, strtolower($email));
 
 if (!$email || !$password) {
     response(false, "Email and password required");
@@ -25,6 +29,9 @@ $user = $userModel->findByEmail($email);
 if (!$user || !password_verify($password, $user['password'])) {
     response(false, "Invalid email or password");
 }
+
+// Transparently upgrade legacy bcrypt hashes to Argon2id on login
+upgradePasswordHashIfNeeded($pdo, (int)$user['id'], $password, (string)$user['password']);
 
 // Auto-link member: if member exists and user.family_id is empty, attach from member
 $member = $memberModel->findByUserId($user['id']);

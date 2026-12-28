@@ -8,6 +8,7 @@ $suvicharResult = ensureDailySuvicharSchema($pdo, true);
 $smartDocResult = ensureSmartDocumentsSchema($pdo, true);
 $rasoiResult = ensureRasoiSchema($pdo, true);
 $celebrationsResult = ensureCelebrationsSchema($pdo, true);
+$securityPerfResult = ensureSecurityAndPerformanceSchema($pdo, true);
 
 $suvicharCols = $pdo->query("SHOW COLUMNS FROM daily_suvichars")->fetchAll(PDO::FETCH_ASSOC);
 $smartDocTables = $pdo->query("SHOW TABLES LIKE '%document%'")->fetchAll(PDO::FETCH_COLUMN);
@@ -32,6 +33,7 @@ echo json_encode([
     'celebrations' => [
         'result' => $celebrationsResult,
         'life_events_columns' => $eventCols
-    ]
+    ],
+    'security_performance' => $securityPerfResult
 ], JSON_PRETTY_PRINT);
 exit;
